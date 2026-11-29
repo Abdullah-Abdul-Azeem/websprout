@@ -14,11 +14,14 @@
             }
             *{
                 margin: 20px;
+                
             }
             h1{
                 font-size: 45px;
             }
             h2{
+                margin-left: 40px;
+                margin-right: 40px;
                 font-size: 25px;
             }
             h3{
@@ -26,6 +29,74 @@
             }
             p{
                 font-size: 15px;
+            }
+            .page_change{
+                text-align: center;
+                margin: 0px;
+                padding-top: 15px;
+                padding-bottom: 15px;
+            }
+            .page_change a{
+                margin-left: 10px;
+                margin-right: 10px;
+                padding-left: 20px;
+                padding-right: 20px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                border: 1px solid #52586e;
+                border-radius: 10px;
+                text-decoration: none;
+                color: aqua;
+            }
+            .page_change a:hover{
+                background-color: aqua;
+                color: black;
+                box-shadow: 0px 0px 15px 5px aqua;
+            }
+            .examples{
+                width: 100%;
+            }
+            .examples th{
+                width: 33%;
+            }
+            .red-text{
+                color: red;
+            }
+            .yellow-back{
+                background-color: yellow;
+            }
+            .big-font{
+                font-family: Arial, sans-serif;
+                font-size: 20px;
+                font-weight: bold;
+            }
+            .blue-border{
+                border: 3px solid blue;
+            }
+            .sample{
+                background-color: #ffffff;
+                color: #000000;
+                font-family: "Times New Roman", serif;
+                padding: 10px;
+                border: 1px solid #2a3658;
+            }
+            .sample p{
+                margin: 5px 0px;
+            }
+            .grey-box{
+                background-color: #cccccc;
+            }
+            p.with-margin{
+                margin: 25px;
+            }
+            p.with-padding{
+                padding: 20px;
+            }
+            .examples td{
+                border-bottom: 0px;
+            }
+            .examples blockquote{
+                margin: 0px;
             }
             blockquote{
                 font-family: monospace;
@@ -46,19 +117,19 @@
                 border-left: 3px solid aqua;
                 padding: 10px;
             }
-            a{
+            .sub_horizontal_menu a{
                 color: aqua;
                 font-size: 15px;
             }
-            a:hover{
+            .sub_horizontal_menu a:hover{
                 box-shadow: 0px 0px 15px 5px aqua;
             }
             .box{
                 border: 1px solid #52586e;
                 margin-top: 20px; 
                 margin-bottom: 20px;
-                margin-left: 20px;
-                margin-right: 20px; 
+                margin-left: 40px;
+                margin-right: 40px; 
                 padding-left: 20px;
                 padding-right: 20px;
                 padding-top: 15px;
@@ -109,9 +180,98 @@
                 height: 112px;
                 background-origin: border-box;
             }
-        </style>
+            .main_horizontal_menu nav{
+                height: 25px;
+                background-color: #0e152e;
+
+                
+            }
+            .main_horizontal_menu nav ul{
+                list-style: none;
+                margin: 0;
+                padding: 0;
+            }
+
+            .main_horizontal_menu nav > ul > li{
+                display: inline-block;
+                position: relative;
+            }
+
+            
+            .main_horizontal_menu nav span{
+                display: block;
+                padding-left: 100px;
+                color: white;
+                text-decoration: none;
+            }
+
+            .main_horizontal_menu nav li ul{
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100px;
+                padding-top: 5px;
+                background-color: rgba(36, 36, 47, 0.968);
+                z-index: 100;
+            
+            }
+
+            .main_horizontal_menu nav li:hover ul{
+                display: block;
+            
+            }
+
+            .main_horizontal_menu nav li ul li{
+                display: block;
+            }
+            th, td {
+                border-bottom: 1px solid #ddd;
+                border-left: 0px;
+                border-right: 0px;
+                padding: 10px;
+                text-align: left;
+            }
+            th{
+                background-color: rgb(85, 100, 141);
+            }
+    </style>
     </head>
     <body>
+        <header id="top">
+        <p class="logo">logo</p>
+    </header>
+
+     <nav class = "main_horizontal_menu">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><span>HTML</span>
+            <ul>
+                <li><a href="p2.html">HTML Basics</a></li>
+                <li><a href="p3.html">HTML Forms &amp; Multimedia</a></li>
+            </ul>
+        </li>
+        <li><span>CSS</span>
+            <ul>
+                <li><a href="">CSS Basics</a></li>
+                <li><a href="">CSS Layout &amp; Design</a></li>
+            </ul>
+        </li>
+        <li><span>JavaScript</span>
+            <ul>
+                <li><a href="">JavaScript Basics</a></li>
+                <li><a href="">JavaScript Conditions</a></li>
+            </ul>
+        </li>
+        <li><span>Practice</span>
+            <ul>
+                <li><a href="">Mistake Clinic</a></li>
+                <li><a href="p4.html">Quick Revision</a></li>
+                <li><a href="">Mock Final Exam</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
         <section class = "heading">
             <h1>CSS Basics</h1>
             <p>CSS changes how a web page looks. Each example shows the CSS rule, the page before, and the page after.</p>
@@ -138,108 +298,195 @@
         <section class = "box" id = "colours">
             <h2>1. Colours</h2>
             <p>The color property changes the colour of the text. You can use a colour name, a hex code like #ff0000, or rgb / rgba.</p>
-            <section class = "examples">
-                <h3>CSS rule	Before (no CSS)	After (with the rule)</h3>
-                <blockquote>
-                .red-text {<br>
-                   color: red;<br>
-                }
-                </blockquote>
-
-                This is a paragraph.
-
-                This is a paragraph.
-            </section>
+            <table class = "examples">
+                <thead>
+                    <tr>
+                        <th>CSS rule</th>
+                        <th>Before (no CSS)</th>
+                        <th>After (with the rule)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <blockquote>
+                            .red-text {<br>
+                            color: red;<br>
+                            }
+                            </blockquote>
+                        </td>
+                        <td>
+                            <div class = "sample"><p>This is a paragraph.</p></div>
+                        </td>
+                        <td>
+                            <div class = "sample"><p class = "red-text">This is a paragraph.</p></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
 
             <q>Remember: rgba has a 4th number for how see-through the colour is (0.0 to 1.0).</q>
         </section>
         <section class = "box" id = "backgrounds">
             <h2>2. Backgrounds</h2>
             <p>background-color changes the colour behind an element. You can also use a picture with background-image.</p>
-            <section class = "examples">
-                <h3>CSS rule	Before (no CSS)	After (with the rule)</h3>
-                <blockquote>
-                .yellow-back {<br>
-                   background-color: yellow;<br>
-                }
-                </blockquote>
-                This is a paragraph.
-                
-                This is a paragraph.
-            </section>
+            <table class = "examples">
+                <thead>
+                    <tr>
+                        <th>CSS rule</th>
+                        <th>Before (no CSS)</th>
+                        <th>After (with the rule)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <blockquote>
+                            .yellow-back {<br>
+                            background-color: yellow;<br>
+                            }
+                            </blockquote>
+                        </td>
+                        <td>
+                            <div class = "sample"><p>This is a paragraph.</p></div>
+                        </td>
+                        <td>
+                            <div class = "sample"><p class = "yellow-back">This is a paragraph.</p></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
             <q>Remember: color is the text colour; background-color is the colour behind it.</q>
         </section>
         <section class = "box" id = "fonts">
             <h2>3. Fonts</h2>
             <p>font-family chooses the font, font-size changes the size and font-weight makes text bold.</p>
-            <section class = "examples">
-                <h3>CSS rule	Before (no CSS)	After (with the rule)</h3>
-                <blockquote>
-                .big-font {<br>
-                   font-family: Arial, sans-serif;<br>
-                   font-size: 20px;<br>
-                   font-weight: bold;
-                }
-                </blockquote>
-                This is a paragraph.
-                
-                This is a paragraph.
-            </section>
+            <table class = "examples">
+                <thead>
+                    <tr>
+                        <th>CSS rule</th>
+                        <th>Before (no CSS)</th>
+                        <th>After (with the rule)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <blockquote>
+                            .big-font {<br>
+                            font-family: Arial, sans-serif;<br>
+                            font-size: 20px;<br>
+                            font-weight: bold;
+                            }
+                            </blockquote>
+                        </td>
+                        <td>
+                            <div class = "sample"><p>This is a paragraph.</p></div>
+                        </td>
+                        <td>
+                            <div class = "sample"><p class = "big-font">This is a paragraph.</p></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
             <q>Remember: always end the font list with a generic font like sans-serif, in case the first font is missing.</q>
         </section>
         <section class = "box" id = "borders">
             <h2>4. Borders</h2>
             <p>border draws a line around an element. You give the width, the style (solid, dashed, dotted) and the colour.</p>
-            <section class = "examples">
-                <h3>CSS rule	Before (no CSS)	After (with the rule)</h3>
-                <blockquote>
-                .blue-border {<br>
-                   border: 3px solid blue;<br>
-                }
-                </blockquote>
-                This is a paragraph.
-                
-                This is a paragraph.
-            </section>
+            <table class = "examples">
+                <thead>
+                    <tr>
+                        <th>CSS rule</th>
+                        <th>Before (no CSS)</th>
+                        <th>After (with the rule)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <blockquote>
+                            .blue-border {<br>
+                            border: 3px solid blue;<br>
+                            }
+                            </blockquote>
+                        </td>
+                        <td>
+                            <div class = "sample"><p>This is a paragraph.</p></div>
+                        </td>
+                        <td>
+                            <div class = "sample"><p class = "blue-border">This is a paragraph.</p></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
             <q>Remember: border: width style colour; in that order.</q>
         </section>
         <section class = "box" id = "margin">
             <h2>5. Margin</h2>
             <p>margin is the space outside the border. It pushes other elements away. The grey boxes show where each paragraph is.</p>
-            <section class = "examples">
-                <h3>CSS rule	Before (no CSS)	After (with the rule)</h3>
-                <blockquote>
-                p.with-margin {<br>
-                   margin: 25px;<br>
-                }
-                </blockquote>
-                First paragraph
-                Second paragraph
-                
-                First paragraph
-                Second paragraph
-            </section>
+            <table class = "examples">
+                <thead>
+                    <tr>
+                        <th>CSS rule</th>
+                        <th>Before (no CSS)</th>
+                        <th>After (with the rule)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <blockquote>
+                            p.with-margin {<br>
+                            margin: 25px;<br>
+                            }
+                            </blockquote>
+                        </td>
+                        <td>
+                            <div class = "sample"><p class = "grey-box">First paragraph</p><p class = "grey-box">Second paragraph</p></div>
+                        </td>
+                        <td>
+                            <div class = "sample"><p class = "grey-box with-margin">First paragraph</p><p class = "grey-box with-margin">Second paragraph</p></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
             <q>Remember: margin is outside the box, so the grey box does not get bigger.</q>
         </section>
         <section class = "box" id = "padding">
             <h2>6. Padding</h2>
             <p>padding is the space inside the border, between the text and the edge of the box.</p>
-            <section class = "examples">
-                <h3>CSS rule	Before (no CSS)	After (with the rule)</h3>
-                <blockquote>
-                p.with-padding {<br>
-                   padding: 20px;<br>
-                }
-                </blockquote>
-                This is a paragraph.
-                
-                This is a paragraph.
-            </section>
+            <table class = "examples">
+                <thead>
+                    <tr>
+                        <th>CSS rule</th>
+                        <th>Before (no CSS)</th>
+                        <th>After (with the rule)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <blockquote>
+                            p.with-padding {<br>
+                            padding: 20px;<br>
+                            }
+                            </blockquote>
+                        </td>
+                        <td>
+                            <div class = "sample"><p class = "grey-box">This is a paragraph.</p></div>
+                        </td>
+                        <td>
+                            <div class = "sample"><p class = "grey-box with-padding">This is a paragraph.</p></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
             <q>Remember: padding is inside the box, so the grey box gets bigger.</q>
         </section>
         <section class = "box">
             <h2>Margin or padding?</h2>
-            <table border = "1">
+            <table border = "0">
                 <thead>
                     <tr>
                         <th></th>
@@ -269,5 +516,10 @@
             <img src="boxmodel.png" alt = "box model">
             <p>The dashed line is the outside edge of the margin. The thick cyan line is the border.</p>
         </section>
+        <section class = "page_change">
+            <a href="html-forms.html">← HTML Forms</a>
+            <a href="css-layout.html">Next: CSS Layout →</a>
+        </section>
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
     </body>
 </html>
