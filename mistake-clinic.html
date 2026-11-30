@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Websprout</title>
+        <link rel="stylesheet" href="styles_Abdullah.css">
+        <script src="mistake-clinic.js"></script>
+    </head>
+<body>
+    <header id="top">
+        <p class="logo">Websprout</p>
+    </header>
+
+    <nav>
+    <ul>
+        <li><a href="index.html"><span>Home</span></a></li>
+        <li><span>HTML</span>
+            <ul>
+                <li><a href="p2.html">HTML Basics</a></li>
+                <li><a href="p3.html">HTML Forms &amp; Multimedia</a></li>
+            </ul>
+        </li>
+        <li><span>CSS</span>
+            <ul>
+                <li><a href="css-basics.html">CSS Basics</a></li>
+                <li><a href="css-layout.html">CSS Layout &amp; Design</a></li>
+            </ul>
+        </li>
+        <li><span>JavaScript</span>
+            <ul>
+                <li><a href="js-basics.html">JavaScript Basics</a></li>
+                <li><a href="js-conditions.html">JavaScript Conditions</a></li>
+            </ul>
+        </li>
+        <li><span>Practice</span>
+            <ul>
+                <li><a href="mistake-clinic.html">Mistake Clinic</a></li>
+                <li><a href="p4.html">Quick Revision</a></li>
+                <li><a href="mock-exam.html">Mock Final Exam</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+<section class="clinic">
+<section class = "heading"> 
+<h1>Mistake Clinic</h1>
+<p>Each code example has one mistake. Read the code and click the answer that says what is wrong.<p>
+</section>   
+<br>
+<q class="clinic">There are 6 exercises: 2 HTML, 2 CSS and 2 JavaScript. You can answer each exercise only once.</q>
+<section class = "box">
+<h2>Exercise 1 (HTML)</h2>
+
+<blockquote>&lt;h1&gt;Welcome to PagePrep<br>
+&lt;p&gt;Revise for the final exam.&lt;/p&gt;</blockquote>
+
+<p>What is wrong with this code?</p>
+         <button id="e1a" class="choice">The h1 has no closing tag</button>
+         <button id="e1b" class="choice">The p must come before the h1</button>
+         <button id="e1c" class="choice">h1 needs an alt attribute</button>
+         <p id="screen_display1"></p>
+</section> 
+<section class = "box">  
+<h2>Exercise 2 (HTML)</h2>
+
+<blockquote>&lt;img src="logo.png" width="200"&gt;</blockquote>
+
+<p>What is wrong with this code?</p>
+         <button id="e2a" class="choice">img needs a closing tag</button>
+         <button id="e2b" class="choice">The alt attribute is missing</button>
+         <button id="e2c" class="choice">width must be written in CSS</button>
+         <p id="screen_display2"></p>
+
+</section> 
+<section class = "box">  
+<h2>Exercise 3 (CSS)</h2>
+
+<blockquote>card {<br>
+&nbsp;&nbsp;border: 1px solid blue;<br>
+}<br><br>
+&lt;div class="card"&gt;Hello&lt;/div&gt;
+</blockquote>
+
+
+
+<p>What is wrong with this code?</p>
+         <button id="e3a" class="choice">The class selector needs a dot: .card</button>
+         <button id="e3b" class="choice">blue is not a colour</button>
+         <button id="e3c" class="choice">A div cannot have a class</button>
+         <p id="screen_display3"></p>
+
+</section> 
+<section class = "box">  
+<h2>Exercise 4 (CSS)</h2>
+
+<blockquote>p {<br>
+&nbsp;&nbsp;color: red<br>
+&nbsp;&nbsp;font-size: 20px;<br>
+}</blockquote>
+
+<p>What is wrong with this code?</p>
+         <button id="e4a" class="choice">font-size must use pt, not px</button>
+         <button id="e4b" class="choice">p cannot have a colour</button>
+         <button id="e4c" class="choice">A semicolon is missing after red</button>
+         <p id="screen_display4"></p>
+
+</section> 
+<section class = "box">  
+<h2>Exercise 5 (JavaScript)</h2>
+
+<blockquote>var age = window.prompt( "Enter your age" );<br>
+if ( age = 18 )<br>
+&nbsp;&nbsp;window.alert( "You are 18" );</blockquote>
+
+<p>What is wrong with this code?</p>
+         <button id="e5a" class="choice">prompt cannot ask for a number</button>
+         <button id="e5b" class="choice">It uses = instead of == in the if</button>
+         <button id="e5c" class="choice">alert must come before the if</button>
+         <p id="screen_display5"></p>
+
+</section> 
+<section class = "box">  
+<h2>Exercise 6 (JavaScript)</h2>
+
+<blockquote>var a = window.prompt( "First number" );<br>
+var b = window.prompt( "Second number" );<br>
+var sum = a + b;<br>
+document.writeln( "Sum is " + sum );</blockquote>
+
+<p>What is wrong with this code?</p>
+         <button id="e6a" class="choice">writeln cannot show numbers</button>
+         <button id="e6b" class="choice">var cannot store numbers</button>
+         <button id="e6c" class="choice">The input was not changed to numbers with parseInt</button>
+         <p id="screen_display6"></p>
+
+</section> 
+  
+<h2>Score: <span id="score">0</span> / 6</h2>
+<button id = "reset">Start Again</button>
+</section>
+<section class = "page_change">
+            <a href="#">← JavaScript Conditions</a>
+            <a href="#">Next: Quick Revision →</a>
+        </section>
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>
