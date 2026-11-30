@@ -275,9 +275,7 @@ q {
     padding-left: 40px;
     padding-right: 20px;
     padding-bottom: 35px;
-    margin: 0px;
-    margin-left: -20px;
-    margin-right: -20px;
+    margin: 0px;
     height: 112px;
     background-origin: border-box;
 }
@@ -376,7 +374,7 @@ strong {
     color: black;
     font-size: 20px;
 }
-.output h4{
+.output h3{
     text-shadow: 3px 3px 4px #888888;
 }
 .boxshadow {
@@ -606,7 +604,7 @@ strong {
 }
 
 #reset:hover{
-    background-color: white
+    background-color: white;
 }
 
 #score{
@@ -616,4 +614,15 @@ strong {
 
 q.clinic{
    margin-left: 40px;
+}
+.box img, .print-example img {
+    width: 100%;
+}
+
+nav li ul li a, nav li ul li span {
+    margin: 0px;
+}
+
+section.clinic {
+    margin: 0px;
 }

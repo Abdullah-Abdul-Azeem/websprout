@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset = "utf-8">
         <title>Websprout</title>
         <link rel="stylesheet" href="styles_Abdullah.css">
         <script src="mistake-clinic.js"></script>
@@ -15,8 +16,8 @@
         <li><a href="index.html"><span>Home</span></a></li>
         <li><span>HTML</span>
             <ul>
-                <li><a href="p2.html">HTML Basics</a></li>
-                <li><a href="p3.html">HTML Forms &amp; Multimedia</a></li>
+                <li><a href="html-basics.html">HTML Basics</a></li>
+                <li><a href="html-forms.html">HTML Forms &amp; Multimedia</a></li>
             </ul>
         </li>
         <li><span>CSS</span>
@@ -31,10 +32,10 @@
                 <li><a href="js-conditions.html">JavaScript Conditions</a></li>
             </ul>
         </li>
-        <li><span>Practice</span>
+        <li class="current"><span>Practice</span>
             <ul>
                 <li><a href="mistake-clinic.html">Mistake Clinic</a></li>
-                <li><a href="p4.html">Quick Revision</a></li>
+                <li><a href="revision.html">Quick Revision</a></li>
                 <li><a href="mock-exam.html">Mock Final Exam</a></li>
             </ul>
         </li>
@@ -43,7 +44,7 @@
 <section class="clinic">
 <section class = "heading"> 
 <h1>Mistake Clinic</h1>
-<p>Each code example has one mistake. Read the code and click the answer that says what is wrong.<p>
+<p>Each code example has one mistake. Read the code and click the answer that says what is wrong.</p>
 </section>   
 <br>
 <q class="clinic">There are 6 exercises: 2 HTML, 2 CSS and 2 JavaScript. You can answer each exercise only once.</q>
@@ -138,8 +139,8 @@ document.writeln( "Sum is " + sum );</blockquote>
 <button id = "reset">Start Again</button>
 </section>
 <section class = "page_change">
-            <a href="#">← JavaScript Conditions</a>
-            <a href="#">Next: Quick Revision →</a>
+            <a href="js-conditions.html">← JavaScript Conditions</a>
+            <a href="revision.html">Next: Quick Revision →</a>
         </section>
         <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 </body>

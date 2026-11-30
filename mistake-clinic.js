@@ -46,7 +46,7 @@ function display1_correct()
     var score = document.getElementById("score");
     var scoreValue = parseInt(document.getElementById("score").textContent);
     screen_display1.style.color = "#AAFF00";
-    screen_display1.innerHTML = "Correct! Without </h1> the paragraph also becomes part of the heading.";
+    screen_display1.innerHTML = "Correct! Without &lt;/h1&gt; the paragraph also becomes part of the heading.";
     e1a.removeEventListener("click", display1_correct, false);
     e1b.removeEventListener("click", display1_wrong, false);
     e1c.removeEventListener("click", display1_wrong, false);
