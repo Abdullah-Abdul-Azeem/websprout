@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Websprout - Quick Revision</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="top">
+        <p class="logo">Websprout</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><span><a href="index.html">Home</a></span></li>
+
+            <li>
+                <span>HTML</span>
+                <ul>
+                    <li><a href="html-basics.html">HTML Basics</a></li>
+                    <li><a href="html-forms.html">HTML Forms &amp; Multimedia</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <span>CSS</span>
+                <ul>
+                    <li><a href="css-basics.html">CSS Basics</a></li>
+                    <li><a href="css-layout.html">CSS Layout &amp; Design</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <span>JavaScript</span>
+                <ul>
+                    <li><a href="js-basics.html">JavaScript Basics</a></li>
+                    <li><a href="js-conditions.html">JavaScript Conditions</a></li>
+                </ul>
+            </li>
+
+            <li class="current">
+                <span>Practice</span>
+                <ul>
+                    <li><a href="mistake-clinic.html">Mistake Clinic</a></li>
+                    <li><a href="revision.html">Quick Revision</a></li>
+                    <li><a href="mock-exam.html">Mock Final Exam</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="banner">
+        <h1>Quick Revision</h1>
+        <p>The most important points for each subject. Read the notes, try the flashcards, then do the Quick Check.</p>
+        <p>To print this page, press <strong>Ctrl + P</strong>.</p>
+    </section>
+
+    <div class="content">
+
+        <p class="noprint" style="text-align: center; margin: 20px;">
+            Go to:
+            <a href="#html">HTML</a> |
+            <a href="#css">CSS</a> |
+            <a href="#js">JavaScript</a> |
+            <a href="#check">Quick Check</a>
+        </p>
+
+        <div class="box" id="html">
+            <h2>HTML</h2>
+            <ul>
+                <li>Every page starts with &lt;!DOCTYPE html&gt; and has a head and a body.</li>
+                <li>Headings go from h1 to h6, and p is for paragraphs.</li>
+                <li>An img needs src and alt, and has no closing tag.</li>
+                <li>Form fields like email and number are checked by the browser if marked required.</li>
+            </ul>
+
+            <p><strong>Must memorize:</strong></p>
+            <p class="memorize">
+                &lt;!DOCTYPE html&gt;<br>
+                &lt;html&gt;<br>
+                &lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;title&gt;...&lt;/title&gt;&lt;/head&gt;<br>
+                &lt;body&gt; ... &lt;/body&gt;<br>
+                &lt;/html&gt;
+            </p>
+
+            <table class="data">
+                <caption>ul and ol</caption>
+                <tr>
+                    <th></th>
+                    <th>ul</th>
+                    <th>ol</th>
+                </tr>
+                <tr>
+                    <td>Shows</td>
+                    <td>Bullets</td>
+                    <td>Numbers</td>
+                </tr>
+                <tr>
+                    <td>Use it for</td>
+                    <td>Items in any order</td>
+                    <td>Steps in order</td>
+                </tr>
+            </table>
+
+            <p>Flashcards (move the mouse over a card)</p>
+            <table class="flash">
+                <tr>
+                    <td>
+                        <p class="term">A numbered list</p>
+                        <p class="meaning">&lt;ol&gt;</p>
+                    </td>
+                    <td>
+                        <p class="term">Alt text for an image</p>
+                        <p class="meaning">alt</p>
+                    </td>
+                    <td>
+                        <p class="term">Spans two columns</p>
+                        <p class="meaning">colspan</p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="box" id="css">
+            <h2>CSS</h2>
+            <ul>
+                <li>A CSS rule is selector { property: value; }.</li>
+                <li>A class selector starts with a dot (like .card).</li>
+                <li>margin is outside the border; padding is inside.</li>
+                <li>A hover changes a link when the mouse is over it: a:hover.</li>
+            </ul>
+
+            <p><strong>Must memorize:</strong></p>
+            <p class="memorize">
+                &lt;link rel="stylesheet" type="text/css" href="style.css"&gt;<br>
+                selector { property: value; }<br>
+                @media print { nav { display: none; } }
+            </p>
+
+            <table class="data">
+                <caption>margin and padding</caption>
+                <tr>
+                    <th></th>
+                    <th>margin</th>
+                    <th>padding</th>
+                </tr>
+                <tr>
+                    <td>Where</td>
+                    <td>Outside the border</td>
+                    <td>Inside the border</td>
+                </tr>
+                <tr>
+                    <td>Example</td>
+                    <td>margin: 10px;</td>
+                    <td>padding: 10px;</td>
+                </tr>
+            </table>
+
+            <p>Flashcards (move the mouse over a card)</p>
+            <table class="flash">
+                <tr>
+                    <td>
+                        <p class="term">Space inside the border</p>
+                        <p class="meaning">padding</p>
+                    </td>
+                    <td>
+                        <p class="term">Class selector for cards</p>
+                        <p class="meaning">.card</p>
+                    </td>
+                    <td>
+                        <p class="term">Mouse over a link</p>
+                        <p class="meaning">:hover</p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="box" id="js">
+            <h2>JavaScript</h2>
+            <ul>
+                <li>var makes a variable, and = gives it a value.</li>
+                <li>parseInt() changes text to a whole number.</li>
+                <li>== checks value; === checks value and type.</li>
+                <li>document.getElementById() finds an element and innerHTML changes it.</li>
+            </ul>
+
+            <p><strong>Must memorize:</strong></p>
+            <p class="memorize">
+                var x = parseInt(prompt("Enter a number"));<br>
+                document.getElementById("out").innerHTML = x;
+            </p>
+
+            <table class="data">
+                <caption>= and ==</caption>
+                <tr>
+                    <th></th>
+                    <th>=</th>
+                    <th>==</th>
+                </tr>
+                <tr>
+                    <td>Name</td>
+                    <td>Assignment</td>
+                    <td>Equality</td>
+                </tr>
+                <tr>
+                    <td>Example</td>
+                    <td>x = 5;</td>
+                    <td>if (x == 5)</td>
+                </tr>
+            </table>
+
+            <p>Flashcards (move the mouse over a card)</p>
+            <table class="flash">
+                <tr>
+                    <td>
+                        <p class="term">Text to whole number</p>
+                        <p class="meaning">parseInt</p>
+                    </td>
+                    <td>
+                        <p class="term">Changes element content</p>
+                        <p class="meaning">innerHTML</p>
+                    </td>
+                    <td>
+                        <p class="term">Both checks true</p>
+                        <p class="meaning">&amp;&amp;</p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="box noprint" id="check">
+            <h2>Quick Check</h2>
+            <p>Three questions, one from each subject. Click one answer for each question.</p>
+
+            <div class="question">
+                <p><strong>1. HTML: which attribute must every img have?</strong></p>
+                <button type="button" onclick="checkAnswer(1, 'href')">href</button>
+                <button type="button" onclick="checkAnswer(1, 'alt')">alt</button>
+                <button type="button" onclick="checkAnswer(1, 'size')">size</button>
+            </div>
+
+            <div class="question">
+                <p><strong>2. CSS: what is the space between the content and the border?</strong></p>
+                <button type="button" onclick="checkAnswer(2, 'padding')">padding</button>
+                <button type="button" onclick="checkAnswer(2, 'margin')">margin</button>
+                <button type="button" onclick="checkAnswer(2, 'spacing')">spacing</button>
+            </div>
+
+            <div class="question">
+                <p><strong>3. JavaScript: which one changes the text inside an element?</strong></p>
+                <button type="button" onclick="checkAnswer(3, 'window.alert')">window.alert</button>
+                <button type="button" onclick="checkAnswer(3, 'parseInt')">parseInt</button>
+                <button type="button" onclick="checkAnswer(3, 'innerHTML')">innerHTML</button>
+            </div>
+
+            <p>Score: <strong id="score">0 / 3</strong></p>
+            <button type="button" onclick="showResults()">See my result</button>
+            <button type="button" onclick="resetQuiz()">Start again</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Websprout - Web Programming group project</p>
+        <p>Made by: abdulrahman, abdullah, shehaab</p>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+
+    <script src="scripts/revision-quiz.js"></script>
+</body>
+</html>

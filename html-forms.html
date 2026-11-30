@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Websprout - HTML Forms &amp; Multimedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="top">
+        <p class="logo">Websprout</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><span><a href="index.html">Home</a></span></li>
+
+            <li class="current">
+                <span>HTML</span>
+                <ul>
+                    <li><a href="html-basics.html">HTML Basics</a></li>
+                    <li><a href="html-forms.html">HTML Forms<br>&amp; Multimedia</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <span>CSS</span>
+                <ul>
+                    <li><a href="css-basics.html">CSS Basics</a></li>
+                    <li><a href="css-layout.html">CSS Layout<br>&amp; Design</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <span>JavaScript</span>
+                <ul>
+                    <li><a href="js-basics.html">JavaScript<br>Basics</a></li>
+                    <li><a href="js-conditions.html">JavaScript<br>Conditions</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <span>Practice</span>
+                <ul>
+                    <li><a href="mistake-clinic.html">Mistake Clinic</a></li>
+                    <li><a href="revision.html">Quick<br>Revision</a></li>
+                    <li><a href="mock-exam.html">Mock Final<br>Exam</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="banner">
+        <h1>HTML Forms &amp; Multimedia</h1>
+        <p>How forms collect information, and how the browser checks it before sending.</p>
+    </section>
+
+    <div class="content">
+
+        <h2>How a form works</h2>
+        <p>A form collects information from the user. Each field has a label, and the Submit button sends the form. HTML5 fields like email and number are checked by the browser, so no JavaScript is needed.</p>
+
+        <figure>
+            <img src="images/banner.png" alt="Three steps: fill in, check, result" width="480" height="140">
+            <figcaption>Figure 1: What happens when you press Submit.</figcaption>
+        </figure>
+
+        <h2>Form elements</h2>
+        <table class="data">
+            <tr>
+                <th>Element</th>
+                <th>Example</th>
+                <th>What it is for</th>
+            </tr>
+            <tr><td>Text</td><td>&lt;input type="text"&gt;</td><td>One line of text</td></tr>
+            <tr><td>Email</td><td>&lt;input type="email"&gt;</td><td>An email address (the format is checked)</td></tr>
+            <tr><td>Number</td><td>&lt;input type="number" min="1" max="5"&gt;</td><td>A number between min and max</td></tr>
+            <tr><td>Range</td><td>&lt;input type="range"&gt;</td><td>A slider</td></tr>
+            <tr><td>Radio</td><td>&lt;input type="radio" name="level"&gt;</td><td>Choose one option</td></tr>
+            <tr><td>Text area</td><td>&lt;textarea rows="4"&gt;</td><td>Many lines of text</td></tr>
+            <tr><td>Required</td><td>required</td><td>The field cannot be empty</td></tr>
+        </table>
+
+        <h2>Practice form</h2>
+        <p class="notice">This form is only for practice. Nothing you type is saved.</p>
+
+        <form method="get" action="">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+            <label for="topic">Favourite topic</label>
+            <input list="topics" id="topic" name="topic">
+            <datalist id="topics">
+                <option value="HTML">
+                <option value="CSS">
+                <option value="JavaScript">
+            </datalist>
+
+            <label>Your level</label>
+            <label class="inline"><input type="radio" name="level" value="beginner"> Beginner</label>
+            <label class="inline"><input type="radio" name="level" value="good"> Good</label>
+            <label class="inline"><input type="radio" name="level" value="ready"> Ready for the exam</label>
+
+            <label for="rating">Rate this lesson (1 to 5)</label>
+            <input type="number" id="rating" name="rating" min="1" max="5">
+
+            <label for="confidence">Confidence (0 to 10)</label>
+            <input type="range" id="confidence" name="confidence" min="0" max="10">
+
+            <label for="comments">Comments</label>
+            <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Clear">
+        </form>
+
+        <h3>Try to break it</h3>
+        <table class="data">
+            <tr>
+                <th>Try this</th>
+                <th>What happens</th>
+            </tr>
+            <tr><td>Leave the name empty</td><td>The browser stops the form</td></tr>
+            <tr><td>Type "sara@" as the email</td><td>The browser says the email is not complete</td></tr>
+            <tr><td>Type 9 as the rating</td><td>The browser says the number must be 5 or less</td></tr>
+            <tr><td>Fill everything in correctly</td><td>The form is sent and the page reloads</td></tr>
+        </table>
+
+        <h2>Quiz: which input type?</h2>
+        <p>Click one answer for each question.</p>
+
+        <div class="question">
+            <strong>1. Which input type checks that an email address is correct?</strong><br>
+            <input type="button" id="q1a" value="text" onclick="wrong('q1result', 'email')">
+            <input type="button" id="q1b" value="email" onclick="right('q1result')">
+            <input type="button" id="q1c" value="url" onclick="wrong('q1result', 'email')">
+            <p id="q1result"></p>
+        </div>
+
+        <div class="question">
+            <strong>2. Which input type shows a slider?</strong><br>
+            <input type="button" id="q2a" value="number" onclick="wrong('q2result', 'range')">
+            <input type="button" id="q2b" value="range" onclick="right('q2result')">
+            <input type="button" id="q2c" value="search" onclick="wrong('q2result', 'range')">
+            <p id="q2result"></p>
+        </div>
+
+        <div class="question">
+            <strong>3. Which attribute stops the form if a field is empty?</strong><br>
+            <input type="button" id="q3a" value="required" onclick="right('q3result')">
+            <input type="button" id="q3b" value="placeholder" onclick="wrong('q3result', 'required')">
+            <input type="button" id="q3c" value="value" onclick="wrong('q3result', 'required')">
+            <p id="q3result"></p>
+        </div>
+
+        <p class="score" id="score">Score: 0 / 3</p>
+        <input type="button" id="seeResult" value="See my result" onclick="seeResult()">
+        <input type="button" id="startAgain" value="Start again" onclick="startAgain()">
+        <p id="finalMessage"></p>
+
+        <p>
+            <a href="html-basics.html">&larr; HTML Basics</a> |
+            <a href="css-basics.html">Next: CSS Basics &rarr;</a>
+        </p>
+
+    </div>
+
+    <footer>
+        <p>Websprout - Web Programming group project</p>
+        <p>Made by: abdulrahman, abdullah, shehaab</p>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+
+    <script src="scripts/forms-quiz.js"></script>
+</body>
+</html>

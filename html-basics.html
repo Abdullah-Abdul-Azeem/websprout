@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Websprout - HTML Basics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="top">
+        <p class="logo">Websprout</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><span><a href="index.html">Home</a></span></li>
+
+            <li class="current">
+                <span>HTML</span>
+                <ul>
+                    <li><a href="html-basics.html">HTML Basics</a></li>
+                    <li><a href="html-forms.html">HTML Forms &amp; Multimedia</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <span>CSS</span>
+                <ul>
+                    <li><a href="css-basics.html">CSS Basics</a></li>
+                    <li><a href="css-layout.html">CSS Layout &amp; Design</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <span>JavaScript</span>
+                <ul>
+                    <li><a href="js-basics.html">JavaScript Basics</a></li>
+                    <li><a href="js-conditions.html">JavaScript Conditions</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <span>Practice</span>
+                <ul>
+                    <li><a href="mistake-clinic.html">Mistake Clinic</a></li>
+                    <li><a href="revision.html">Quick Revision</a></li>
+                    <li><a href="mock-exam.html">Mock Final Exam</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="banner">
+        <h1>HTML Basics</h1>
+        <p>Six core HTML elements. Each topic has a short explanation, the code, and what it looks like in the browser.</p>
+    </section>
+
+    <div class="content">
+
+        <h2 id="contents">Contents</h2>
+        <ol>
+            <li><a href="#headings">Headings</a></li>
+            <li><a href="#paragraphs">Paragraphs</a></li>
+            <li><a href="#hyperlinks">Hyperlinks</a></li>
+            <li><a href="#images">Images</a></li>
+            <li><a href="#lists">Lists</a></li>
+            <li><a href="#tables">Tables</a></li>
+        </ol>
+
+        <div class="box" id="headings">
+            <h2>1. Headings</h2>
+            <p>HTML has six heading levels, from h1 to h6. h1 is the biggest and most important. h6 is the smallest. Use headings to organize your page like a book has chapters and sections.</p>
+
+            <table class="example">
+                <tr>
+                    <td class="code">
+                        &lt;h1&gt;Main title&lt;/h1&gt;<br>
+                        &lt;h2&gt;Section title&lt;/h2&gt;<br>
+                        &lt;h3&gt;Smaller heading&lt;/h3&gt;
+                    </td>
+                    <td>
+                        <div class="output-box">
+                            <h1 style="font-size:28px; margin:4px 0; color:#000;">Main title</h1>
+                            <h2 style="font-size:20px; margin:4px 0; color:#000;">Section title</h2>
+                            <h3 style="font-size:16px; margin:4px 0; color:#000;">Smaller heading</h3>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+            <p class="remember"><strong>Remember:</strong> use only one h1 per page. It tells the browser what the page is about.</p>
+
+            <div class="check">
+                <p>Check yourself: which heading tag is the biggest?</p>
+                <p class="hint">(move the mouse here to see the answer)</p>
+                <p class="answer">h1</p>
+            </div>
+
+            <p><a href="#contents">Back to contents</a></p>
+        </div>
+
+        <div class="box" id="paragraphs">
+            <h2>2. Paragraphs</h2>
+            <p>The p element is used for a paragraph of text. Each paragraph starts on a new line. Extra spaces in the code are shown as one space in the browser.</p>
+
+            <table class="example">
+                <tr>
+                    <td class="code">
+                        &lt;p&gt;HTML describes the structure of a page.&lt;/p&gt;<br>
+                        &lt;p&gt;This text has extra&nbsp;&nbsp;&nbsp;spaces.&lt;/p&gt;
+                    </td>
+                    <td>
+                        <div class="output-box">
+                            <p style="color:#000; margin:4px 0;">HTML describes the structure of a page.</p>
+                            <p style="color:#000; margin:4px 0;">This text has extra   spaces.</p>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+            <p class="remember"><strong>Remember:</strong> extra spaces and new lines in the code do not show on the page.</p>
+
+            <div class="check">
+                <p>Check yourself: you type five spaces between two words. How many spaces will the browser show?</p>
+                <p class="hint">(move the mouse here to see the answer)</p>
+                <p class="answer">One space</p>
+            </div>
+
+            <p><a href="#contents">Back to contents</a></p>
+        </div>
+
+        <div class="box" id="hyperlinks">
+            <h2>3. Hyperlinks</h2>
+            <p>The a element makes a link. href is where the link goes. A link can go to another page, or to a part of the same page using an id.</p>
+
+            <table class="example">
+                <tr>
+                    <td class="code">
+                        &lt;a href="index.html"&gt;Go to the homepage&lt;/a&gt;<br>
+                        &lt;a href="#tables"&gt;Jump to Tables&lt;/a&gt;
+                    </td>
+                    <td>
+                        <div class="output-box">
+                            <a href="index.html" style="color:#0057d8;">Go to the homepage</a><br>
+                            <a href="#tables" style="color:#0057d8;">Jump to Tables</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+            <p class="remember"><strong>Remember:</strong> the text between the tags is what the user clicks.</p>
+
+            <div class="check">
+                <p>Check yourself: how do you link to a part of the page with id="lists"?</p>
+                <p class="hint">(move the mouse here to see the answer)</p>
+                <p class="answer">href="#lists"</p>
+            </div>
+
+            <p><a href="#contents">Back to contents</a></p>
+        </div>
+
+        <div class="box" id="images">
+            <h2>4. Images</h2>
+            <p>The img element shows a picture. src is the path to the file and alt is the text shown if the picture cannot load. img has no closing tag.</p>
+
+            <table class="example">
+                <tr>
+                    <td class="code">
+                        &lt;img src="images/banner.png"<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;alt="Websprout banner"<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;width="240" height="70"&gt;
+                    </td>
+                    <td>
+                        <div class="output-box">
+                            <img src="images/banner.png" alt="Websprout banner" width="120" height="50">
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+            <p class="remember"><strong>Remember:</strong> every img needs an alt attribute. It helps people who cannot see the image and is required in the exam.</p>
+
+            <div class="check">
+                <p>Check yourself: what does the browser show if the picture file is missing?</p>
+                <p class="hint">(move the mouse here to see the answer)</p>
+                <p class="answer">The alt text</p>
+            </div>
+
+            <p><a href="#contents">Back to contents</a></p>
+        </div>
+
+        <div class="box" id="lists">
+            <h2>5. Lists</h2>
+            <p>ul makes a list with bullets and ol makes a numbered list. Each item goes inside li.</p>
+
+            <table class="example">
+                <tr>
+                    <td class="code">
+                        &lt;ul&gt;<br>
+                        &nbsp;&nbsp;&lt;li&gt;HTML&lt;/li&gt;<br>
+                        &nbsp;&nbsp;&lt;li&gt;CSS&lt;/li&gt;<br>
+                        &lt;/ul&gt;<br><br>
+                        &lt;ol&gt;<br>
+                        &nbsp;&nbsp;&lt;li&gt;Read the lesson&lt;/li&gt;<br>
+                        &nbsp;&nbsp;&lt;li&gt;Take the quiz&lt;/li&gt;<br>
+                        &lt;/ol&gt;
+                    </td>
+                    <td>
+                        <div class="output-box">
+                            <ul style="color:#000; margin:4px 0 8px 18px;">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                            </ul>
+                            <ol style="color:#000; margin:4px 0 0 18px;">
+                                <li>Read the lesson</li>
+                                <li>Take the quiz</li>
+                            </ol>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+            <p class="remember"><strong>Remember:</strong> ul = bullets, ol = numbers. Both always use li for each item.</p>
+
+            <div class="check">
+                <p>Check yourself: which list should you use for steps that must be in order?</p>
+                <p class="hint">(move the mouse here to see the answer)</p>
+                <p class="answer">ol (ordered list)</p>
+            </div>
+
+            <p><a href="#contents">Back to contents</a></p>
+        </div>
+
+        <div class="box" id="tables">
+            <h2>6. Tables</h2>
+            <p>A table stores data in rows and columns. tr is a row, th is a header cell and td is a normal cell. caption gives the table a title.</p>
+
+            <table class="example">
+                <tr>
+                    <td class="code">
+                        &lt;table border="1"&gt;<br>
+                        &nbsp;&nbsp;&lt;caption&gt;Exam topics&lt;/caption&gt;<br>
+                        &nbsp;&nbsp;&lt;tr&gt;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Topic&lt;/th&gt;&lt;th&gt;Chapter&lt;/th&gt;<br>
+                        &nbsp;&nbsp;&lt;/tr&gt;<br>
+                        &nbsp;&nbsp;&lt;tr&gt;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;HTML&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;<br>
+                        &nbsp;&nbsp;&lt;/tr&gt;<br>
+                        &lt;/table&gt;
+                    </td>
+                    <td>
+                        <div class="output-box">
+                            <table border="1" style="border-collapse:collapse; color:#000; font-size:13px;">
+                                <caption style="color:#000; font-size:12px;">Exam topics</caption>
+                                <tr>
+                                    <th style="padding:4px 8px; background:#ddd;">Topic</th>
+                                    <th style="padding:4px 8px; background:#ddd;">Chapter</th>
+                                </tr>
+                                <tr>
+                                    <td style="padding:4px 8px;">HTML</td>
+                                    <td style="padding:4px 8px;">2</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding:4px 8px;">CSS</td>
+                                    <td style="padding:4px 8px;">4</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+            <p class="remember"><strong>Remember:</strong> tr = row, th = header cell, td = normal cell.</p>
+
+            <div class="check">
+                <p>Check yourself: which attribute makes a cell span across two columns?</p>
+                <p class="hint">(move the mouse here to see the answer)</p>
+                <p class="answer">colspan="2"</p>
+            </div>
+
+            <p><a href="#contents">Back to contents</a></p>
+        </div>
+
+        <p>
+            <a href="index.html">&larr; Home</a> |
+            <a href="html-forms.html">Next: HTML Forms &rarr;</a>
+        </p>
+
+    </div>
+
+    <footer>
+        <p>Websprout - Web Programming group project</p>
+        <p>Made by: abdulrahman, abdullah, shehaab</p>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+
+</body>
+</html>
