@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Websprout</title>
+        <link rel="stylesheet" href="styles_Abdullah.css">
+    </head>
+    <body>
+        <header id="top">
+        <p class="logo">logo</p>
+    </header>
+
+    <nav class = "main_horizontal_menu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><span>HTML</span>
+                <ul>
+                    <li><a href="p2.html">HTML Basics</a></li>
+                    <li><a href="p3.html">HTML Forms &amp; Multimedia</a></li>
+                </ul>
+            </li>
+            <li><span>CSS</span>
+                <ul>
+                    <li><a href="">CSS Basics</a></li>
+                    <li><a href="">CSS Layout &amp; Design</a></li>
+                </ul>
+            </li>
+            <li><span>JavaScript</span>
+                <ul>
+                    <li><a href="">JavaScript Basics</a></li>
+                    <li><a href="">JavaScript Conditions</a></li>
+                </ul>
+            </li>
+            <li><span>Practice</span>
+                <ul>
+                    <li><a href="">Mistake Clinic</a></li>
+                    <li><a href="p4.html">Quick Revision</a></li>
+                    <li><a href="">Mock Final Exam</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <section class = "heading"> 
+<h1>CSS Layout & Design</h1>
+<p>How to choose elements with selectors, move them with positioning, and make them react to the mouse.</p>
+</section>   
+<section class = "box">
+<h2>1. Selectors</h2>
+<p>A selector says which elements a CSS rule will change.</p>
+<table>
+    <thead>
+        <tr>
+            <th>Selector</th>
+            <th>Example</th>
+            <th>What it selects</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Element</td>
+            <td>p { }</td>
+            <td>Every p element</td>
+        </tr>
+        <tr>
+            <td>Class</td>
+            <td>.card { }</td>
+            <td>Every element with class="card"</td>
+        </tr>
+        <tr>
+            <td>Group</td>
+            <td>h1, h2 { }</td>
+            <td>All h1 and all h2 elements</td>
+        </tr>
+        <tr>
+            <td>Inside another</td>
+            <td>nav a { }</td>
+            <td>Links that are inside a nav</td>
+        </tr>
+        <tr>
+            <td>Pseudo-class</td>
+            <td>a:hover { }</td>
+            <td>A link while the mouse is over it</td>
+        </tr>
+    </tbody>
+</table>
+</section>
+<section class = "box">  
+<h2>2. Block and inline elements</h2>
+<p>Block elements (like div, p, h1) start on a new line and take the full width. Inline elements (like span, a) stay in the same line.</p>
+<section class = "block">
+<div>div (block)</div>
+<div>div (block)</div>
+<span>span (inline)</span> <span>span (inline)</span>
+</section>
+</section>
+<section class = "box">  
+<h2>3. Positioning</h2>
+<p><strong>Relative:</strong> the element moves from where it would normally be. The orange box moved 60px right and 10px down.</p>
+<section class = "display">
+<blockquote>
+.moved {
+   position: relative;
+   left: 60px;
+   top: 10px;
+}
+</blockquote>
+<section class = "output">
+    <section class = "positioning_box1">
+normal box
+</section>
+<section class = "positioning_box2">
+moved box
+</section>
+</section>
+</section>
+<p><strong>Absolute:</strong> the element is placed exactly, measured from its parent box. The orange box sits in the top right corner.</p>
+<section class = "display">
+<blockquote>
+.corner {
+   position: absolute;
+   top: 10px;
+   right: 10px;
+}
+</blockquote>
+<section class = "output">
+<section class = "positioning_box1">
+normal box
+</section>
+<section class = "positioning_box3">
+corner box
+</section>
+</section>
+</section>
+<p><strong>z-index:</strong> when boxes overlap, the one with the higher z-index is in front.</p>
+<section class = "display">
+<blockquote>
+.layer1 { z-index: 1; }
+.layer2 { z-index: 2; }
+</blockquote>
+<section class = "output">
+<section class = "positioning_box1">
+z-index: 1
+</section>
+<section class = "positioning_box4">
+z-index: 2
+</section>
+</section>
+</section>
+</section>
+
+<section class="box">
+    <h2>4. Hover effects</h2>
+    <section class="display">
+        <blockquote>
+.hover-box p {
+    display: none;
+}
+
+.hover-box:hover p {
+    display: block;
+    color: green;
+}
+        </blockquote>
+
+        <section class="output hover-demo">
+            <div class="hover-demo-links">
+                <a href="#">Link one</a>
+                <a href="#">Link two</a>
+            </div>
+
+            <div class="hover-box">
+                Move the mouse here
+                <p>Hello! I was hidden.</p>
+            </div>
+        </section>
+    </section>
+</section>
+
+
+<section class="box">
+    <h2>5. Drop-down menu</h2>
+    <p>The list is hidden with display: none. When the mouse is over the menu, display: block shows it.</p>
+
+    <section class="display">
+        <blockquote>
+.menu-demo ul {
+    display: none;
+}
+
+.menu-demo:hover ul {
+    display: block;
+}
+        </blockquote>
+
+        <section class="output dropdown-demo">
+            <ul class="demo-menu">
+                <li>
+                    <a href="#">Menu</a>
+                    <ul>
+                        <li><a href="#">Lessons</a></li>
+                        <li><a href="#">Quizzes</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+    </section>
+</section>
+
+<section class="box">
+    <h2>6. Screen and print</h2>
+
+    <p>@media print sets styles that are only used when the page is printed. Here the menu is hidden and the colours change to black on white.</p>
+
+    <blockquote class="print-code">
+@media print {
+    body { background-color: white; color: black; }
+    nav { display: none; }
+}
+    </blockquote>
+
+    <section class="print-examples">
+        <div class="print-example">
+            <p>On the screen:</p>
+            <img src="screen.png" alt="Page appearance on the screen">
+        </div>
+
+        <div class="print-example">
+            <p>When printed:</p>
+            <img src="print.png" alt="Page appearance when printed">
+        </div>
+    </section>
+</section>
+<section class="box"> 
+<h2>7. Extra: shadows (Chapter 5)</h2>
+<section class = "display">
+<blockquote>
+.shadow-text { text-shadow: 3px 3px 4px #888888; }
+
+.shadow-box { box-shadow: 5px 5px 10px #888888; }
+</blockquote>
+<section class = "output">
+
+<h4>Text with a shadow</h4>
+<p class = "boxshadow">A box with a shadow</p>
+</section>
+</section>
+</section>
+
+        <section class = "page_change">
+            <a href="css-basics.html">← CSS Basics</a>
+            <a href="#">Next: JavaScript Basics →</a>
+        </section>
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    </body>
+</html>
