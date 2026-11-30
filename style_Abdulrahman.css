@@ -396,7 +396,7 @@ table.cards {
 
 
 .card {
-    min-height: 180px;
+    height: 200px;
     background-color: #141b30;
     border: 1px solid #243056;
     border-top: 4px solid #4de3f0;
