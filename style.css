@@ -1,867 +1,677 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+/* base */
 html {
-    background-color: rgb(11, 16, 32);
-    color: white;
-    font-family: sans-serif;
-    margin: 0px;
+    background-color: #0b1020;
+    color: #e6e9f2;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
 }
 
 body {
-    margin: 0px;
-}
-
-* {
-    margin: 20px;
+    margin: 0;
 }
 
 h1 {
-    font-size: 45px;
+    font-size: 38px;
+    color: white;
+    margin-bottom: 10px;
 }
 
 h2 {
-    margin-left: 40px;
-    margin-right: 40px;
-    font-size: 25px;
+    font-size: 24px;
+    color: white;
+    margin-bottom: 8px;
 }
 
-.box h2 {
-    margin-left: 20px;
-    margin-right: 0px;
+h3 {
+    font-size: 18px;
+    color: white;
 }
 
+p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
 
-header{
+a {
+    color: #4de3f0;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* header */
+header {
     background-color: #0f1630;
     padding: 16px 60px;
     border-bottom: 1px solid #243056;
-
 }
 
-.logo{
+.logo {
     font-size: 22px;
     font-weight: bold;
+    color: white;
     margin: 0;
-    color: #ffffff;
 }
 
-nav{
+/* nav */
+nav {
     background-color: #0b1226;
     padding: 0 60px;
-
 }
 
-nav ul{
+nav ul {
     list-style: none;
     margin: 0;
     padding: 0;
-
 }
 
-nav > ul > li{
-    display: inline;
+nav > ul > li {
+    display: inline-block;
     position: relative;
     padding: 12px 14px;
-
 }
 
-nav span{
-    color: #ffffff;
+nav span {
+    color: white;
     font-weight: bold;
     font-size: 14px;
     cursor: pointer;
 }
 
-nav a{
+nav a {
     color: white;
     text-decoration: none;
     font-size: 14px;
-
 }
 
-nav a:hover{
+nav a:hover {
     color: #4de3f0;
 }
 
-nav li ul{
+nav li ul {
     display: none;
     position: absolute;
     top: 100%;
     left: 0;
     background-color: #141b30;
     border: 1px solid #243056;
-    min-width: 210px;
+    min-width: 200px;
     z-index: 10;
 }
 
 nav li ul li {
     display: block;
     padding: 9px 14px;
-
 }
 
-nav li:hover ul{
+nav li:hover ul {
     display: block;
-    padding: 0%;
-    margin: 0;
 }
 
-nav li.current > span {
+nav li.current > span,
+nav li.current > a {
     color: #4de3f0;
 }
-h3 {
-    font-size: 20px;
-}
 
-p {
-    font-size: 15px;
-}
-
-.page_change {
-    text-align: center;
-    margin: 0px;
-    padding-top: 15px;
-    padding-bottom: 15px;
-}
-
-.page_change a {
-    margin-left: 10px;
-    margin-right: 10px;
-    padding-left: 20px;
-    padding-right: 20px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    border: 1px solid #52586e;
-    border-radius: 10px;
-    text-decoration: none;
-    color: aqua;
-}
-
-.page_change a:hover {
-    background-color: aqua;
-    color: black;
-    box-shadow: 0px 0px 15px 5px aqua;
-}
-
-.examples {
-    width: 100%;
-}
-
-.examples th {
-    width: 33%;
-}
-
-.red-text {
-    color: red;
-}
-
-.yellow-back {
-    background-color: yellow;
-}
-
-.big-font {
-    font-family: Arial, sans-serif;
-    font-size: 20px;
-    font-weight: bold;
-}
-
-.blue-border {
-    border: 3px solid blue;
-}
-
-.sample {
-    background-color: #ffffff;
-    color: #000000;
-    font-family: "Times New Roman", serif;
-    padding: 10px;
-    border: 1px solid #2a3658;
-}
-
-.sample p {
-    margin: 5px 0px;
-}
-
-.grey-box {
-    background-color: #cccccc;
-}
-
-p.with-margin {
-    margin: 25px;
-}
-
-p.with-padding {
-    padding: 20px;
-}
-
-.examples td {
-    border-bottom: 0px;
-}
-
-blockquote {
-    font-family: monospace;
-    color: orange;
-    font-size: 15px;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    padding-left: 20px;
-    padding-right: 20px;
-    padding-top: 15px;
-    padding-bottom: 25px;
-    background-color: black;
-}
-
-.examples blockquote {
-    margin: 0px;
-}
-
-q {
-    quotes: none;
-    font-weight: bold;
-    background-color: rgb(26, 36, 64);
-    border-left: 3px solid aqua;
-    padding: 10px;
-}
-
-.sub_horizontal_menu a {
-    color: aqua;
-    font-size: 15px;
-}
-
-.sub_horizontal_menu a:hover {
-    box-shadow: 0px 0px 15px 5px aqua;
-}
-
-.sub_horizontal_menu {
-    text-align: center;
-    margin: 0px;
-    padding-top: 15px;
-    padding-bottom: 15px;
+/* banner */
+.banner {
+    background-color: #0f1630;
+    background-image: url(images/grid.png);
+    background-repeat: repeat;
+    padding: 50px 60px;
+    border-bottom: 1px solid #243056;
     overflow: hidden;
 }
 
-.sub_horizontal_menu ul {
-    margin: 0px;
-    padding: 0px;
-    overflow: hidden;
-}
-
-.sub_horizontal_menu li {
-    display: block;
-    float: left;
-    width: 16.66%;
-    margin: 0px;
-    padding: 0px;
-}
-
-.sub_horizontal_menu a {
-    display: block;
-    margin-left: 10px;
-    margin-right: 10px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    border: 1px solid #52586e;
-    border-radius: 10px;
-    text-decoration: none;
-    color: aqua;
-}
-
-.sub_horizontal_menu a:hover {
-    background-color: aqua;
-    color: black;
-}
-
-.heading {
-    background-image: url(banner.png);
-    padding-top: 10px;
-    padding-left: 40px;
-    padding-right: 20px;
-    padding-bottom: 35px;
-    margin: 0px;
-
-    height: 112px;
-    background-origin: border-box;
-}
-
-.main_horizontal_menu {
-    height: 25px;
-    background-color: #0e152e;
-}
-
-.main_horizontal_menu ul {
-    list-style: none;
-    margin: 0px;
-    padding: 0px;
-}
-
-.main_horizontal_menu > ul > li {
-    display: inline-block;
+.banner h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 6px black;
     position: relative;
-    margin: 0px;
-    padding: 0px;
+    animation: slideIn 1s ease-out;
 }
 
-.main_horizontal_menu a,
-.main_horizontal_menu span {
-    display: block;
-    padding-left: 100px;
-    color: white;
-    text-decoration: none;
+@keyframes slideIn {
+    from {
+        left: -80px;
+        opacity: 0;
+    }
+    to {
+        left: 0;
+        opacity: 1;
+    }
 }
 
-.main_horizontal_menu li ul {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0px;
-    width: 100px;
-    padding-top: 5px;
-    background-color: rgba(36, 36, 47, 0.968);
-    z-index: 100;
+/* content */
+.content {
+    padding: 30px 60px;
 }
-
-.main_horizontal_menu li:hover ul {
-    display: block;
-}
-
-.main_horizontal_menu li ul li {
-    display: block;
-}
-
-th,
-td {
-    border-bottom: 1px solid #ddd;
-    border-left: 0px;
-    border-right: 0px;
-    padding: 10px;
-    text-align: left;
-}
-
-th {
-    background-color: rgb(85, 100, 141);
-}
-strong {
-    margin: 0px;
-}
-.box table {
-    width: 70%;
-}
-
-.display {
-    width: 100%;
-    margin: 20px 0px;
-    font-size: 0px;
-}
-
-.display blockquote {
-    display: inline-block;
-    vertical-align: top;
-    width: 48%;
-    height: 150px;
-    margin: 0px;
-    box-sizing: border-box;
-    font-size: 15px;
-}
-
-.output {
-    display: inline-block;
-    vertical-align: top;
-    position: relative;
-    width: 48%;
-    min-height: 190px;
-    margin: 0px;
-    padding: 10px;
-    padding-bottom: 30px;
-    box-sizing: border-box;
-    background-color: white;
-    color: black;
-    font-size: 20px;
-}
-.output h3{
-    text-shadow: 3px 3px 4px #888888;
-}
-.boxshadow {
-    padding: 10px;
-    box-shadow: 5px 5px 10px #888888;
-}
-
-.positioning_box1 {
-    width: 175px;
-    height: 65px;
-    color: black;
-    display: block;
-    background-color: aqua;
-    border: solid 1px black;
-    position: relative;
-    margin: 0px;
-    box-sizing: border-box;
-    z-index: 1;
-}
-
-.positioning_box2 {
-    width: 175px;
-    height: 65px;
-    color: black;
-    display: block;
-    background-color: orange;
-    border: solid 1px black;
-    position: relative;
-    left: 60px;
-    top: 10px;
-    margin: 0px;
-    box-sizing: border-box;
-}
-
-.positioning_box3 {
-    width: 175px;
-    height: 65px;
-    color: black;
-    display: block;
-    background-color: orange;
-    border: solid 1px black;
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    margin: 0px;
-    box-sizing: border-box;
-}
-
-.positioning_box4 {
-    width: 175px;
-    height: 65px;
-    color: black;
-    display: block;
-    background-color: orange;
-    border: solid 1px black;
-    position: relative;
-    left: 40px;
-    top: -30px;
-    margin: 0px;
-    box-sizing: border-box;
-    z-index: 2;
-}
-
-.block {
-    display: block;
-    background-color: white;
-    color: black;
-    padding: 10px;
-    padding-bottom: 30px;
-}
-
-.block div {
-    border: solid 2px blue;
-}
-
-.block span {
-    border: solid 2px red;
-}
-
-
-.hover-demo {
-    font-size: 15px;
-}
-
-.hover-demo-links {
-    margin: 0px;
-    padding: 0px;
-}
-
-.hover-demo-links a {
-    display: inline-block;
-    margin: 0px 10px 15px 0px;
-    padding: 10px 15px;
-    color: blue;
-}
-
-.hover-demo-links a:hover {
-    color: white;
-    background-color: blue;
-}
-
-.hover-box {
-    margin: 0px;
-    padding: 12px;
-    border: 1px dashed black;
-    color: black;
-}
-
-.hover-box p {
-    display: none;
-    margin: 0px;
-    color: green;
-    font-weight: bold;
-}
-
-.hover-box:hover p {
-    display: block;
-}
-
-.dropdown-demo {
-    font-size: 15px;
-    z-index: 1;
-}
-
-.dropdown-demo ul {
-    list-style: none;
-    margin: 0px;
-    padding: 0px;
-}
-
-.dropdown-demo .demo-menu > li {
-    display: inline-block;
-    position: relative;
-    margin: 0px;
-    padding: 0px;
-}
-
-.dropdown-demo .demo-menu a {
-    display: block;
-    margin: 0px;
-    padding: 12px 20px;
-    background-color: #131b30;
-    color: aqua;
-    text-decoration: none;
-    border: 1px solid #2a3658;
-}
-
-.dropdown-demo .demo-menu a:hover {
-    background-color: aqua;
-    color: black;
-}
-
-.dropdown-demo .demo-menu li ul {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0px;
-    width: 160px;
-    margin: 0px;
-    padding: 0px;
-    background-color: #131b30;
-    z-index: 10;
-}
-
-.dropdown-demo .demo-menu li:hover > ul,
-.dropdown-demo .demo-menu li:focus-within > ul {
-    display: block;
-}
-
-.dropdown-demo .demo-menu li ul li {
-    display: block;
-    margin: 0px;
-    padding: 0px;
-}
-
-.dropdown-demo .demo-menu li ul a {
-    padding: 10px 15px;
-}
-
 
 .box {
-    border: 1px solid #52586e;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    margin-left: 40px;
-    margin-right: 40px;
-    padding-left: 20px;
-    padding-right: 20px;
-    padding-top: 15px;
-    padding-bottom: 25px;
-    background-color: rgb(19, 27, 48);
+    background-color: #141b30;
+    border: 1px solid #243056;
+    padding: 20px 24px;
+    margin: 20px 0;
 }
 
-.print-examples {
-    display: flex;
-    gap: 20px;
+/* contents list on the html page */
+ol {
+    margin: 10px 0 24px 24px;
 }
 
-.print-example {
+ol li {
+    margin-bottom: 6px;
+}
+
+ol li a {
+    color: #4de3f0;
+}
+
+/* example tables: code on the left, output on the right */
+table.example {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+}
+
+table.example td {
     width: 50%;
+    vertical-align: top;
+    padding: 0;
 }
-.choice{
-    margin-left: 10px;
-    margin-right: 10px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    color: white;
+
+td.code {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
     background-color: black;
-    border: solid 1px aqua;
+    color: #ffc857;
+    padding: 14px;
+    line-height: 1.8;
 }
 
-.choice:hover{
-    color: black;
-    background-color: aqua;
-}
-
-#reset{
-    margin-left: 40px;
-    margin-right: 10px;
-    margin-top: -10px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    width: 130px;
-    color: black;
-    background-color: aqua;
-    border: solid 1px aqua;
-}
-
-#reset:hover{
+.output-box {
     background-color: white;
+    border: 1px solid #243056;
+    padding: 14px;
+    min-height: 60px;
+    color: black;
 }
 
-#score{
-    padding: 0px;
-    margin: 0px;
+.output-box h1,
+.output-box h2,
+.output-box h3 {
+    color: black;
+    margin: 4px 0;
 }
 
-q.clinic{
-   margin-left: 40px;
-}
-.box img, .print-example img {
-    width: 100%;
-}
-
-nav li ul li a, nav li ul li span {
-    margin: 0px;
-}
-
-section.clinic {
-    margin: 0px;
-}
-
-
-/* Mohammed Shehaab - WebSprout
-   JavaScript Basics, JavaScript Conditions and Mock Final Exam */
-
-
-/* This removes the extra margin around the main content */
-.content {
-    margin: 0px;
-}
-
-
-/* This is for the boxes that display JavaScript code */
-.content .code {
-    background-color: black;
-    color: orange;
-    font-family: monospace;
+.output-box p {
+    margin: 4px 0;
     font-size: 15px;
-    padding: 15px;
-    margin: 10px 0px;
-    overflow-wrap: break-word;
+    color: black;
 }
 
+.output-box a {
+    color: #0057d8;
+}
 
-/* This is for the tables that show information and results */
-.content .box .data {
-    width: 100%;
-    margin: 10px 0px;
+.output-box ul,
+.output-box ol {
+    margin: 4px 0 4px 18px;
+    color: black;
+}
+
+.output-box table {
+    font-size: 13px;
     border-collapse: collapse;
 }
 
-.content .data th,
-.content .data td {
-    padding: 10px;
-    text-align: left;
-}
-
-
-/* This puts the code and the expected output next to each other */
-.content .box .compare {
-    width: 100%;
-    margin: 10px 0px;
-}
-
-.compare > tbody > tr > td {
-    width: 50%;
-    vertical-align: top;
-    border-bottom: 0px;
-}
-
-
-/* This is for the labels above the code and output */
-th.col-label {
-    background-color: transparent;
-    text-align: left;
-    color: #a7b3cc;
-    font-weight: normal;
-    padding: 5px;
-    border-bottom: 0px;
-}
-
-
-/* This changes the heading inside the white output box */
-.sample h1 {
+.output-box th,
+.output-box td {
+    padding: 4px 8px;
+    border: 1px solid black;
+    background: none;
     color: black;
-    font-size: 1.5em;
-    margin: 5px;
 }
 
-
-/* This makes a box that looks like a JavaScript pop-up */
-.dialog {
-    background-color: white;
-    color: black;
-    border: 1px solid #999999;
-    width: 300px;
-    max-width: 100%;
-    box-sizing: border-box;
-    padding: 5px 15px;
-    margin: 10px 0px;
-    font-family: Arial, sans-serif;
+.output-box th {
+    background-color: #dddddd;
 }
 
-
-/* This adds space between the text inside the pop-up */
-.dialog p {
-    margin: 8px 0px;
+/* remember box */
+.remember {
+    border-left: 4px solid #4de3f0;
+    background-color: #10172b;
+    padding: 8px 14px;
+    margin: 14px 0;
+    font-size: 14px;
 }
 
-
-/* This is for the small title at the top of the pop-up */
-.dialog-title {
-    color: #666666;
-    font-size: small;
+/* check yourself box */
+.check {
+    border: 1px dashed #4de3f0;
+    padding: 12px 16px;
+    margin: 14px 0;
+    cursor: default;
 }
 
-
-/* This makes the input field shown in the prompt example */
-.dialog-field {
-    border: 1px solid #999999;
-    padding: 4px;
+.hint {
+    color: #9aa3bd;
+    font-size: 13px;
+    margin: 4px 0;
 }
 
-
-/* This moves the OK button to the right */
-.dialog-buttons {
-    text-align: right;
-}
-
-
-/* This gives the OK button a blue background */
-.dialog-ok {
-    background-color: #1a73e8;
-    color: white;
-    padding: 3px 14px;
-    margin: 0px;
-}
-
-
-/* This makes the reminders stand out from the normal text */
-.content .remember {
-    background-color: rgb(26, 36, 64);
-    border-left: 3px solid aqua;
-    padding: 10px;
-}
-
-
-/* This is for the notice on the mock exam page */
-.content .notice {
-    background-color: rgb(26, 36, 64);
-    border-left: 3px solid orange;
-    padding: 10px;
-}
-
-
-/* This is for the small notes under the examples */
-.content .grey {
-    color: #a7b3cc;
-    font-size: small;
-}
-
-
-/* Green for correct answers and passed marks */
-.content .right {
-    color: lightgreen;
-}
-
-
-/* Red for wrong answers and failed marks */
-.content .wrong {
-    color: #ff6666;
-}
-
-
-/* Orange for warnings when the input is not valid */
-.content .warning {
-    color: orange;
-}
-
-
-/* This is for the buttons that run the JavaScript functions */
-.content .button {
-    background-color: aqua;
-    color: black;
-    border: 1px solid aqua;
-    border-radius: 5px;
-    padding: 10px 15px;
-    margin: 0px;
-    cursor: pointer;
-}
-
-
-/* This changes the button when the mouse is over it */
-.content .button:hover {
-    background-color: white;
-    box-shadow: 0px 0px 10px aqua;
-}
-
-
-/* This puts the three practice questions next to each other */
-.content .box .example {
-    width: 100%;
-    margin: 10px 0px;
-}
-
-.example td {
-    width: 33%;
-    vertical-align: top;
-    border-bottom: 0px;
-}
-
-
-/* This makes the box for the practice questions */
-.content .check {
-    border: 1px dashed #52586e;
-    padding: 10px;
-    margin: 10px 0px;
-}
-
-.content .check p {
-    margin: 10px 0px;
-}
-
-
-/* This hides the answer until the mouse is over the box */
-.content .answer {
+.answer {
     display: none;
-    color: lightgreen;
+    color: #ffc857;
+    font-weight: bold;
+    margin: 6px 0 0 0;
 }
 
-.content .check:hover .answer {
+.check:hover .answer {
     display: block;
 }
 
+/* data table */
+table.data {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 20px 0;
+}
 
-/* This makes the exam score bigger and bold */
-.content .score {
-    font-size: 18px;
+.data th {
+    background-color: #243056;
+    color: white;
+    text-align: left;
+    padding: 10px 12px;
+}
+
+.data td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #243056;
+}
+
+.data caption {
+    text-align: left;
+    color: #9aa3bd;
+    padding-bottom: 6px;
+    font-size: 14px;
+}
+
+/* cards on the homepage */
+table.cards {
+    width: 100%;
+    border-spacing: 14px;
+    border-collapse: separate;
+}
+
+.cards td {
+    width: 33%;
+    vertical-align: top;
+}
+
+.card {
+    height: 180px;
+    background-color: #141b30;
+    border: 1px solid #243056;
+    border-top: 4px solid #4de3f0;
+    padding: 18px;
+}
+
+.card:hover {
+    box-shadow: 0 0 14px #4de3f0;
+}
+
+.card .symbol {
+    font-family: "Courier New", monospace;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffc857;
+    margin-bottom: 8px;
+}
+
+.grey {
+    color: #9aa3bd;
+    font-size: 14px;
+}
+
+/* buttons that look like links */
+a.button {
+    display: inline-block;
+    background-color: #4de3f0;
+    color: #0b1020;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 18px;
+    margin-right: 10px;
+    margin-top: 16px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+a.button:hover {
+    background-color: #ffc857;
+    color: #0b1020;
+    box-shadow: 0 0 14px #4de3f0;
+    text-decoration: none;
+}
+
+/* tip of the day */
+#tip {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+#newTip {
+    background-color: #4de3f0;
+    color: #0b1020;
+    font-weight: bold;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+#newTip:hover {
+    background-color: #ffc857;
+}
+
+/* quiz questions (forms page and revision page) */
+.question {
+    background-color: #141b30;
+    border: 1px solid #243056;
+    padding: 14px 16px;
+    margin: 12px 0;
+}
+
+.question input[type="button"],
+.question button {
+    background-color: transparent;
+    color: #4de3f0;
+    border: 1px solid #4de3f0;
+    padding: 6px 14px;
+    margin: 8px 6px 0 0;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 3px;
+}
+
+.question input[type="button"]:hover,
+.question button:hover {
+    background-color: #4de3f0;
+    color: #0b1020;
+}
+
+.question button.correct {
+    background-color: transparent;
+    border-color: transparent;
+    color: #5cff8a;
+    font-weight: bold;
+    cursor: default;
+}
+
+.question button.wrong {
+    background-color: transparent;
+    border-color: transparent;
+    color: #ff7a6b;
+    font-weight: bold;
+    cursor: default;
+}
+
+.correct {
+    color: #5cff8a;
     font-weight: bold;
 }
 
-
-/* This is for the links and buttons outside the lesson boxes */
-.content > p {
-    margin: 20px 40px;
+.wrong {
+    color: #ff7a6b;
+    font-weight: bold;
 }
 
-
-/* This gives the lesson links and revision links their colour */
-.content > p a,
-#revise a {
-    color: aqua;
+.score {
+    font-weight: bold;
+    font-size: 18px;
+    margin: 14px 0;
 }
 
-.content > p a:hover,
-#revise a:hover {
-    color: white;
+#finish,
+#again,
+#seeResult,
+#startAgain {
+    background-color: #4de3f0;
+    color: #0b1020;
+    font-weight: bold;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    margin-right: 10px;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+#finish:hover,
+#again:hover,
+#seeResult:hover,
+#startAgain:hover {
+    background-color: #ffc857;
+}
+
+/* forms page */
+.notice {
+    background-color: #141b30;
+    border-left: 4px solid #ffc857;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+form {
+    max-width: 700px;
+    width: 100%;
+    background-color: #141b30;
+    border: 1px solid #243056;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 14px;
+    margin-bottom: 4px;
+}
+
+label.inline {
+    display: inline;
+    font-weight: normal;
+    margin-right: 12px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[list],
+input[type="password"],
+input[type="date"],
+input[type="file"],
+textarea {
+    background-color: #0b1020;
+    color: #e6e9f2;
+    border: 1px solid #243056;
+    padding: 7px;
+    width: 95%;
+    font-size: 14px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+textarea:focus {
+    border: 2px solid #4de3f0;
+    outline: none;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #4de3f0;
+    color: #0b1020;
+    font-weight: bold;
+    border: none;
+    padding: 9px 18px;
+    margin-top: 16px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+figcaption {
+    font-size: 13px;
+    color: #9aa3bd;
+    margin-top: 6px;
+}
+
+/* must memorize box on revision page */
+.memorize {
+    font-family: "Courier New", monospace;
+    background-color: black;
+    color: #ffc857;
+    border-left: 4px solid #ffc857;
+    padding: 12px;
+    margin: 10px 0;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+/* flashcards */
+table.flash {
+    width: 100%;
+    border-spacing: 10px;
+    border-collapse: separate;
+    margin: 10px 0;
+}
+
+.flash td {
+    width: 33%;
+    height: 70px;
+    text-align: center;
+    background-color: #141b30;
+    border: 1px solid #243056;
+    cursor: default;
+    vertical-align: middle;
+}
+
+.flash .term {
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    color: #ffc857;
+    margin: 0;
+}
+
+.flash .meaning {
+    display: none;
+    margin: 0;
+}
+
+.flash td:hover {
+    background-color: #4de3f0;
+    color: #0b1020;
+}
+
+.flash td:hover .term {
+    display: none;
+}
+
+.flash td:hover .meaning {
+    display: block;
+    color: #0b1020;
+    font-weight: bold;
+}
+
+/* footer */
+footer {
+    background-color: #0f1630;
+    border-top: 1px solid #243056;
+    padding: 24px 60px;
+    margin-top: 40px;
+    text-align: center;
+    color: #9aa3bd;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 6px 0;
+}
+
+footer a {
+    color: #4de3f0;
+}
+
+/* print: only the revision page needs this, hides nav and the quiz */
+@media print {
+    nav,
+    .noprint {
+        display: none;
+    }
+
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    .box {
+        background-color: white;
+        border: 1px solid black;
+    }
+
+    h1,
+    h2,
+    h3,
+    p,
+    li {
+        color: black;
+    }
+
+    a {
+        color: black;
+    }
+
+    .banner {
+        background-image: none;
+        background-color: white;
+    }
+
+    .memorize {
+        background-color: white;
+        color: black;
+        border: 1px solid black;
+    }
+
+    .flash td {
+        background-color: white;
+        border: 1px solid black;
+        color: black;
+    }
+
+    .flash .term {
+        color: black;
+    }
+
+    .flash .meaning {
+        display: none;
+    }
+
+    .data th {
+        background-color: #dddddd;
+        color: black;
+    }
 }
