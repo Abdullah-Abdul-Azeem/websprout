@@ -1,11 +1,16 @@
-/* reset */
+
+/* Abdulrahman - WebSprout */
+
+
+
 * {
-    margin: 0;
-    padding: 0;
+    margin: 0px;
+    padding: 0px;
     box-sizing: border-box;
 }
 
-/* base */
+
+
 html {
     background-color: #0b1020;
     color: #e6e9f2;
@@ -15,8 +20,10 @@ html {
 }
 
 body {
-    margin: 0;
+    margin: 0px;
 }
+
+
 
 h1 {
     font-size: 38px;
@@ -40,6 +47,8 @@ p {
     margin-bottom: 10px;
 }
 
+
+
 a {
     color: #4de3f0;
     text-decoration: none;
@@ -49,7 +58,8 @@ a:hover {
     text-decoration: underline;
 }
 
-/* header */
+
+=
 header {
     background-color: #0f1630;
     padding: 16px 60px;
@@ -60,19 +70,24 @@ header {
     font-size: 22px;
     font-weight: bold;
     color: white;
-    margin: 0;
+    margin: 0px;
 }
 
-/* nav */
+.logo span {
+    margin: 0px;
+}
+
+
+
 nav {
     background-color: #0b1226;
-    padding: 0 60px;
+    padding: 0px 60px;
 }
 
 nav ul {
     list-style: none;
-    margin: 0;
-    padding: 0;
+    margin: 0px;
+    padding: 0px;
 }
 
 nav > ul > li {
@@ -98,15 +113,17 @@ nav a:hover {
     color: #4de3f0;
 }
 
+
+
 nav li ul {
     display: none;
     position: absolute;
     top: 100%;
-    left: 0;
+    left: 0px;
     background-color: #141b30;
     border: 1px solid #243056;
     min-width: 200px;
-    z-index: 10;
+    z-index: 100;
 }
 
 nav li ul li {
@@ -114,19 +131,26 @@ nav li ul li {
     padding: 9px 14px;
 }
 
+
+
 nav li:hover ul {
     display: block;
 }
 
+
+
 nav li.current > span,
-nav li.current > a {
+nav li.current > span > a,
+nav li.current > a,
+nav .current {
     color: #4de3f0;
 }
 
-/* banner */
+
+
 .banner {
     background-color: #0f1630;
-    background-image: url(images/grid.png);
+    background-image: url(banner.png);
     background-repeat: repeat;
     padding: 50px 60px;
     border-bottom: 1px solid #243056;
@@ -141,32 +165,52 @@ nav li.current > a {
     animation: slideIn 1s ease-out;
 }
 
+
+
 @keyframes slideIn {
     from {
         left: -80px;
         opacity: 0;
     }
+
     to {
-        left: 0;
+        left: 0px;
         opacity: 1;
     }
 }
 
-/* content */
+
+
 .content {
     padding: 30px 60px;
 }
+
+
 
 .box {
     background-color: #141b30;
     border: 1px solid #243056;
     padding: 20px 24px;
-    margin: 20px 0;
+    margin: 20px 0px;
 }
 
-/* contents list on the html page */
+
+
+body > table.cards,
+body > table.data {
+    width: 90%;
+    margin: 20px auto;
+}
+
+body > .box {
+    width: 90%;
+    margin: 20px auto;
+}
+
+
+
 ol {
-    margin: 10px 0 24px 24px;
+    margin: 10px 0px 24px 24px;
 }
 
 ol li {
@@ -177,18 +221,30 @@ ol li a {
     color: #4de3f0;
 }
 
-/* example tables: code on the left, output on the right */
+
+
+#html > ul,
+#css > ul,
+#js > ul {
+    margin-left: 25px;
+    margin-bottom: 15px;
+}
+
+
+
 table.example {
     width: 100%;
     border-collapse: collapse;
-    margin: 14px 0;
+    margin: 14px 0px;
 }
 
-table.example td {
+table.example > tbody > tr > td {
     width: 50%;
     vertical-align: top;
-    padding: 0;
+    padding: 0px;
 }
+
+
 
 td.code {
     font-family: "Courier New", monospace;
@@ -197,7 +253,14 @@ td.code {
     color: #ffc857;
     padding: 14px;
     line-height: 1.8;
+    overflow-wrap: break-word;
 }
+
+table.example > tbody > tr > td.code {
+    padding: 14px;
+}
+
+
 
 .output-box {
     background-color: white;
@@ -211,11 +274,11 @@ td.code {
 .output-box h2,
 .output-box h3 {
     color: black;
-    margin: 4px 0;
+    margin: 4px 0px;
 }
 
 .output-box p {
-    margin: 4px 0;
+    margin: 4px 0px;
     font-size: 15px;
     color: black;
 }
@@ -226,9 +289,11 @@ td.code {
 
 .output-box ul,
 .output-box ol {
-    margin: 4px 0 4px 18px;
+    margin: 4px 0px 4px 18px;
     color: black;
 }
+
+
 
 .output-box table {
     font-size: 13px;
@@ -239,7 +304,7 @@ td.code {
 .output-box td {
     padding: 4px 8px;
     border: 1px solid black;
-    background: none;
+    background-color: white;
     color: black;
 }
 
@@ -247,45 +312,54 @@ td.code {
     background-color: #dddddd;
 }
 
-/* remember box */
+
+
 .remember {
     border-left: 4px solid #4de3f0;
     background-color: #10172b;
     padding: 8px 14px;
-    margin: 14px 0;
+    margin: 14px 0px;
     font-size: 14px;
 }
 
-/* check yourself box */
+
+
 .check {
     border: 1px dashed #4de3f0;
     padding: 12px 16px;
-    margin: 14px 0;
+    margin: 14px 0px;
     cursor: default;
 }
+
+
 
 .hint {
     color: #9aa3bd;
     font-size: 13px;
-    margin: 4px 0;
+    margin: 4px 0px;
 }
+
+
 
 .answer {
     display: none;
     color: #ffc857;
     font-weight: bold;
-    margin: 6px 0 0 0;
+    margin: 6px 0px;
 }
+
+
 
 .check:hover .answer {
     display: block;
 }
 
-/* data table */
+
+
 table.data {
     width: 100%;
     border-collapse: collapse;
-    margin: 12px 0 20px 0;
+    margin: 12px 0px 20px 0px;
 }
 
 .data th {
@@ -307,7 +381,8 @@ table.data {
     font-size: 14px;
 }
 
-/* cards on the homepage */
+
+
 table.cards {
     width: 100%;
     border-spacing: 14px;
@@ -319,17 +394,22 @@ table.cards {
     vertical-align: top;
 }
 
+
 .card {
-    height: 180px;
+    min-height: 180px;
     background-color: #141b30;
     border: 1px solid #243056;
     border-top: 4px solid #4de3f0;
     padding: 18px;
 }
 
+
+
 .card:hover {
-    box-shadow: 0 0 14px #4de3f0;
+    box-shadow: 0px 0px 14px #4de3f0;
 }
+
+
 
 .card .symbol {
     font-family: "Courier New", monospace;
@@ -339,12 +419,15 @@ table.cards {
     margin-bottom: 8px;
 }
 
+
+
 .grey {
     color: #9aa3bd;
     font-size: 14px;
 }
 
-/* buttons that look like links */
+
+
 a.button {
     display: inline-block;
     background-color: #4de3f0;
@@ -361,15 +444,18 @@ a.button {
 a.button:hover {
     background-color: #ffc857;
     color: #0b1020;
-    box-shadow: 0 0 14px #4de3f0;
+    box-shadow: 0px 0px 14px #4de3f0;
     text-decoration: none;
 }
 
-/* tip of the day */
+
+
 #tip {
     margin-bottom: 12px;
     font-size: 15px;
 }
+
+
 
 #newTip {
     background-color: #4de3f0;
@@ -386,13 +472,16 @@ a.button:hover {
     background-color: #ffc857;
 }
 
-/* quiz questions (forms page and revision page) */
+
+
 .question {
     background-color: #141b30;
     border: 1px solid #243056;
     padding: 14px 16px;
-    margin: 12px 0;
+    margin: 12px 0px;
 }
+
+
 
 .question input[type="button"],
 .question button {
@@ -400,7 +489,7 @@ a.button:hover {
     color: #4de3f0;
     border: 1px solid #4de3f0;
     padding: 6px 14px;
-    margin: 8px 6px 0 0;
+    margin: 8px 6px 0px 0px;
     cursor: pointer;
     font-size: 14px;
     border-radius: 3px;
@@ -412,6 +501,8 @@ a.button:hover {
     color: #0b1020;
 }
 
+
+
 .question button.correct {
     background-color: transparent;
     border-color: transparent;
@@ -419,6 +510,8 @@ a.button:hover {
     font-weight: bold;
     cursor: default;
 }
+
+
 
 .question button.wrong {
     background-color: transparent;
@@ -428,7 +521,14 @@ a.button:hover {
     cursor: default;
 }
 
+
+
 .correct {
+    color: #5cff8a;
+    font-weight: bold;
+}
+
+.right {
     color: #5cff8a;
     font-weight: bold;
 }
@@ -438,16 +538,25 @@ a.button:hover {
     font-weight: bold;
 }
 
+.warning {
+    color: #ffc857;
+}
+
+
+
 .score {
     font-weight: bold;
     font-size: 18px;
-    margin: 14px 0;
+    margin: 14px 0px;
 }
+
+
 
 #finish,
 #again,
 #seeResult,
-#startAgain {
+#startAgain,
+#check > button {
     background-color: #4de3f0;
     color: #0b1020;
     font-weight: bold;
@@ -462,11 +571,13 @@ a.button:hover {
 #finish:hover,
 #again:hover,
 #seeResult:hover,
-#startAgain:hover {
+#startAgain:hover,
+#check > button:hover {
     background-color: #ffc857;
 }
 
-/* forms page */
+
+
 .notice {
     background-color: #141b30;
     border-left: 4px solid #ffc857;
@@ -474,6 +585,8 @@ a.button:hover {
     margin-bottom: 14px;
     font-size: 14px;
 }
+
+
 
 form {
     max-width: 700px;
@@ -484,6 +597,8 @@ form {
     margin-bottom: 20px;
 }
 
+
+
 form label {
     display: block;
     font-weight: bold;
@@ -491,11 +606,15 @@ form label {
     margin-bottom: 4px;
 }
 
+
+
 label.inline {
     display: inline;
     font-weight: normal;
     margin-right: 12px;
 }
+
+
 
 input[type="text"],
 input[type="email"],
@@ -513,13 +632,18 @@ textarea {
     font-size: 14px;
 }
 
+
+
 input[type="text"]:focus,
 input[type="email"]:focus,
 input[type="number"]:focus,
+input[list]:focus,
 textarea:focus {
     border: 2px solid #4de3f0;
     outline: none;
 }
+
+
 
 input[type="submit"],
 input[type="reset"] {
@@ -534,31 +658,51 @@ input[type="reset"] {
     border-radius: 4px;
 }
 
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #ffc857;
+}
+
+
+
+figure {
+    margin: 15px 0px;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}
+
 figcaption {
     font-size: 13px;
     color: #9aa3bd;
     margin-top: 6px;
 }
 
-/* must memorize box on revision page */
+
+
 .memorize {
     font-family: "Courier New", monospace;
     background-color: black;
     color: #ffc857;
     border-left: 4px solid #ffc857;
     padding: 12px;
-    margin: 10px 0;
+    margin: 10px 0px;
     line-height: 1.8;
     font-size: 13px;
 }
 
-/* flashcards */
+
+
 table.flash {
     width: 100%;
     border-spacing: 10px;
     border-collapse: separate;
-    margin: 10px 0;
+    margin: 10px 0px;
 }
+
+
 
 .flash td {
     width: 33%;
@@ -574,18 +718,24 @@ table.flash {
     font-family: "Courier New", monospace;
     font-weight: bold;
     color: #ffc857;
-    margin: 0;
+    margin: 0px;
 }
+
+
 
 .flash .meaning {
     display: none;
-    margin: 0;
+    margin: 0px;
 }
+
+
 
 .flash td:hover {
     background-color: #4de3f0;
     color: #0b1020;
 }
+
+
 
 .flash td:hover .term {
     display: none;
@@ -597,7 +747,8 @@ table.flash {
     font-weight: bold;
 }
 
-/* footer */
+
+
 footer {
     background-color: #0f1630;
     border-top: 1px solid #243056;
@@ -609,22 +760,35 @@ footer {
 }
 
 footer p {
-    margin: 6px 0;
+    margin: 6px 0px;
 }
 
 footer a {
     color: #4de3f0;
 }
 
-/* print: only the revision page needs this, hides nav and the quiz */
+
+
 @media print {
+
     nav,
     .noprint {
         display: none;
     }
 
+    html,
     body {
         background-color: white;
+        color: black;
+    }
+
+    header,
+    footer {
+        background-color: white;
+        color: black;
+    }
+
+    .logo {
         color: black;
     }
 
@@ -641,13 +805,20 @@ footer a {
         color: black;
     }
 
-    a {
+    a,
+    footer a {
         color: black;
     }
 
     .banner {
         background-image: none;
         background-color: white;
+    }
+
+    .banner h1 {
+        color: black;
+        text-shadow: none;
+        animation: none;
     }
 
     .memorize {
@@ -675,3 +846,6 @@ footer a {
         color: black;
     }
 }
+
+
+/* End of Abdulrahman's CSS */
