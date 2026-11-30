@@ -1,0 +1,237 @@
+
+/* Mohammed Shehaab - WebSprout
+   JavaScript Basics, JavaScript Conditions and Mock Final Exam */
+
+
+/* This removes the extra margin around the main content */
+.content {
+    margin: 0px;
+}
+
+
+/* This is for the boxes that display JavaScript code */
+.content .code {
+    background-color: black;
+    color: orange;
+    font-family: monospace;
+    font-size: 15px;
+    padding: 15px;
+    margin: 10px 0px;
+    overflow-wrap: break-word;
+}
+
+
+/* This is for the tables that show information and results */
+.content .box .data {
+    width: 100%;
+    margin: 10px 0px;
+    border-collapse: collapse;
+}
+
+.content .data th,
+.content .data td {
+    padding: 10px;
+    text-align: left;
+}
+
+
+/* This puts the code and the expected output next to each other */
+.content .box .compare {
+    width: 100%;
+    margin: 10px 0px;
+}
+
+.compare > tbody > tr > td {
+    width: 50%;
+    vertical-align: top;
+    border-bottom: 0px;
+}
+
+
+/* This is for the labels above the code and output */
+th.col-label {
+    background-color: transparent;
+    text-align: left;
+    color: #a7b3cc;
+    font-weight: normal;
+    padding: 5px;
+    border-bottom: 0px;
+}
+
+
+/* This changes the heading inside the white output box */
+.sample h1 {
+    color: black;
+    font-size: 1.5em;
+    margin: 5px;
+}
+
+
+/* This makes a box that looks like a JavaScript pop-up */
+.dialog {
+    background-color: white;
+    color: black;
+    border: 1px solid #999999;
+    width: 300px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 5px 15px;
+    margin: 10px 0px;
+    font-family: Arial, sans-serif;
+}
+
+
+/* This adds space between the text inside the pop-up */
+.dialog p {
+    margin: 8px 0px;
+}
+
+
+/* This is for the small title at the top of the pop-up */
+.dialog-title {
+    color: #666666;
+    font-size: small;
+}
+
+
+/* This makes the input field shown in the prompt example */
+.dialog-field {
+    border: 1px solid #999999;
+    padding: 4px;
+}
+
+
+/* This moves the OK button to the right */
+.dialog-buttons {
+    text-align: right;
+}
+
+
+/* This gives the OK button a blue background */
+.dialog-ok {
+    background-color: #1a73e8;
+    color: white;
+    padding: 3px 14px;
+    margin: 0px;
+}
+
+
+/* This makes the reminders stand out from the normal text */
+.content .remember {
+    background-color: rgb(26, 36, 64);
+    border-left: 3px solid aqua;
+    padding: 10px;
+}
+
+
+/* This is for the notice on the mock exam page */
+.content .notice {
+    background-color: rgb(26, 36, 64);
+    border-left: 3px solid orange;
+    padding: 10px;
+}
+
+
+/* This is for the small notes under the examples */
+.content .grey {
+    color: #a7b3cc;
+    font-size: small;
+}
+
+
+/* Green for correct answers and passed marks */
+.content .right {
+    color: lightgreen;
+}
+
+
+/* Red for wrong answers and failed marks */
+.content .wrong {
+    color: #ff6666;
+}
+
+
+/* Orange for warnings when the input is not valid */
+.content .warning {
+    color: orange;
+}
+
+
+/* This is for the buttons that run the JavaScript functions */
+.content .button {
+    background-color: aqua;
+    color: black;
+    border: 1px solid aqua;
+    border-radius: 5px;
+    padding: 10px 15px;
+    margin: 0px;
+    cursor: pointer;
+}
+
+
+/* This changes the button when the mouse is over it */
+.content .button:hover {
+    background-color: white;
+    box-shadow: 0px 0px 10px aqua;
+}
+
+
+/* This puts the three practice questions next to each other */
+.content .box .example {
+    width: 100%;
+    margin: 10px 0px;
+}
+
+.example td {
+    width: 33%;
+    vertical-align: top;
+    border-bottom: 0px;
+}
+
+
+/* This makes the box for the practice questions */
+.content .check {
+    border: 1px dashed #52586e;
+    padding: 10px;
+    margin: 10px 0px;
+}
+
+.content .check p {
+    margin: 10px 0px;
+}
+
+
+/* This hides the answer until the mouse is over the box */
+.content .answer {
+    display: none;
+    color: lightgreen;
+}
+
+.content .check:hover .answer {
+    display: block;
+}
+
+
+/* This makes the exam score bigger and bold */
+.content .score {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/* This is for the links and buttons outside the lesson boxes */
+.content > p {
+    margin: 20px 40px;
+}
+
+
+/* This gives the lesson links and revision links their colour */
+.content > p a,
+#revise a {
+    color: aqua;
+}
+
+.content > p a:hover,
+#revise a:hover {
+    color: white;
+}
