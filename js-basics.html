@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<!-- js-basics.html : Page 6 - JavaScript Basics (Mohammed Shehaab) -->
+<html lang="en">
+   <!-- This part sets the page title and links the CSS and JavaScript files. -->
+   <head>
+      <meta charset="utf-8">
+      <title>WebSprout - JavaScript Basics</title>
+      <link rel="stylesheet" type="text/css" href="style.css">
+      <script src="scripts/js-basics.js"></script>
+   </head>
+
+   <body>
+
+   <!-- The header shows the website name. The top id is used by the Back to top link. -->
+   <header id="top">
+      <p class="logo">Web<span>Sprout</span></p>
+   </header>
+
+   <!-- This menu links all the pages. The lists inside it are for the dropdown menus. -->
+   <nav class="main_horizontal_menu">
+      <ul>
+         <li><a href="index.html">Home</a></li>
+         <li><span>HTML</span>
+            <ul>
+               <li><a href="p2.html">HTML Basics</a></li>
+               <li><a href="p3.html">HTML Forms</a></li>
+            </ul>
+         </li>
+         <li><span>CSS</span>
+            <ul>
+               <li><a href="css-basics.html">CSS Basics</a></li>
+               <li><a href="css-layout.html">CSS Layout</a></li>
+            </ul>
+         </li>
+         <li><span class="current">JavaScript</span>
+            <ul>
+               <li><a href="js-basics.html" class="current">JS Basics</a></li>
+               <li><a href="js-conditions.html">JS Conditions</a></li>
+            </ul>
+         </li>
+         <li><span>Practice</span>
+            <ul>
+               <li><a href="mistake-clinic.html">Mistake Clinic</a></li>
+               <li><a href="p4.html">Quick Revision</a></li>
+               <li><a href="mock-exam.html">Mock Exam</a></li>
+            </ul>
+         </li>
+      </ul>
+   </nav>
+
+   <!-- This is the title and short introduction at the top of the page. -->
+   <section class="banner heading">
+      <h1>JavaScript Basics</h1>
+      <p>JavaScript makes a web page do things: show messages, ask questions and calculate. All examples are from Chapter 6.</p>
+   </section>
+
+   <!-- This section contains the main content of the page. -->
+   <section class="content">
+       
+      <!-- This box explains what JavaScript is and shows how to include it in HTML. -->
+      <div class="box">
+         <h2>What does JavaScript do?</h2>
+         <p>HTML builds the page and CSS styles it. JavaScript makes the page react: it can show messages,
+            ask the user for input and calculate answers. It runs inside the browser on the user's computer
+            (client-side scripting).</p>
+         <p>JavaScript is written inside a script element, usually in the head, or in a separate .js file:</p>
+         <p class="code">&lt;script&gt;<br>&nbsp;&nbsp;&nbsp;window.alert( "Hello!" );<br>&lt;/script&gt;<br><br>&lt;script src="scripts/my-code.js"&gt;&lt;/script&gt;</p>
+         <p class="remember"><strong>Remember:</strong> use a semicolon at the end of simple statements, such as assignments and function calls.</p>
+      </div>
+
+      <!-- These links jump to each example using the id of its box. -->
+      <h2 id="contents">The examples</h2>
+      <p>
+         <a href="#writing">Writing on the page</a> | <a href="#alert">A pop-up message</a> |
+         <a href="#input">Asking for input</a> | <a href="#adding">Adding two numbers</a> |
+         <a href="#operators">Arithmetic operators</a>
+      </p>
+
+      <!-- This example shows how JavaScript writes text on the page. The table puts the code next to the output. -->
+      <div class="box" id="writing">
+         <h2>1. Writing on the page</h2>
+         <p>document.writeln writes HTML into the page while the page is loading.</p>
+         <table class="compare">
+            <tr><th class="col-label">Code</th><th class="col-label">Expected output</th></tr>
+            <tr>
+               <td><p class="code">&lt;script&gt;<br>&nbsp;&nbsp;&nbsp;document.writeln(<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"&lt;h1&gt;Welcome to JavaScript Programming!&lt;/h1&gt;" );<br>&lt;/script&gt;</p></td>
+               <td>
+                  <div class="sample"><h1>Welcome to JavaScript Programming!</h1></div>
+               </td>
+            </tr>
+         </table>
+         <p class="remember"><strong>Remember:</strong> the text between the quotes is a string. It can contain HTML tags like h1.</p>
+      </div>
+
+      <!-- This example explains alert and shows a sample of the pop-up. -->
+      <div class="box" id="alert">
+         <h2>2. A pop-up message</h2>
+         <p>window.alert shows a message in a pop-up box. \n inside the string starts a new line.</p>
+         <table class="compare">
+            <tr><th class="col-label">Code</th><th class="col-label">Expected output</th></tr>
+            <tr>
+               <td><p class="code">window.alert( "Welcome to\nJavaScript\nProgramming!" );</p></td>
+               <td>
+                  <div class="dialog">
+                     <p class="dialog-title">This page says</p>
+                     <p>Welcome to<br>JavaScript<br>Programming!</p>
+                     <p class="dialog-buttons"><span class="dialog-ok">OK</span></p>
+                  </div>
+               </td>
+            </tr>
+         </table>
+         
+         <!-- This button is connected to the alert example in the JavaScript file. -->
+         <p><input type="button" id="try2" class="button" value="Try it"></p>
+         <p class="remember"><strong>Remember:</strong> \n is an escape sequence. It means new line.</p>
+      </div>
+
+      <!-- This example shows how prompt gets input and how alert displays it. -->
+      <div class="box" id="input">
+         <h2>3. Asking for input</h2>
+         <p>window.prompt asks the user to type something. The answer is kept in a variable made with var.</p>
+         <table class="compare">
+            <tr><th class="col-label">Code</th><th class="col-label">Expected output</th></tr>
+            <tr>
+               <td><p class="code">var name;<br>name = window.prompt( "Please enter your name" );<br>window.alert( "Hello, " + name + "!" );</p></td>
+               <td>
+                  <div class="dialog">
+                     <p class="dialog-title">This page says</p>
+                     <p>Please enter your name</p>
+                     <p class="dialog-field">Sara</p>
+                     <p class="dialog-buttons"><span class="dialog-ok">OK</span></p>
+                  </div>
+                  <p class="grey">then (if you type Sara):</p>
+                  <div class="dialog">
+                     <p class="dialog-title">This page says</p>
+                     <p>Hello, Sara!</p>
+                     <p class="dialog-buttons"><span class="dialog-ok">OK</span></p>
+                  </div>
+               </td>
+            </tr>
+         </table>
+         
+         <!-- This button runs the input example from the JavaScript file. -->
+         <p><input type="button" id="try3" class="button" value="Try it"></p>
+         <p class="remember"><strong>Remember:</strong> + joins strings together. This is called concatenation.</p>
+      </div>
+
+      <!-- This example shows how to convert input to numbers before adding them. -->
+      <div class="box" id="adding">
+         <h2>4. Adding two numbers</h2>
+         <p>When the user clicks OK, prompt returns text. If they click Cancel, it returns null. parseInt converts the start of numeric text to an integer, so + adds numbers instead of joining strings.</p>
+         <table class="compare">
+            <tr><th class="col-label">Code</th><th class="col-label">Expected output</th></tr>
+            <tr>
+               <td><p class="code">var first = window.prompt( "First number" );<br>var second = window.prompt( "Second number" );<br>var sum = parseInt( first ) + parseInt( second );<br>window.alert( "The sum is " + sum );</p></td>
+               <td>
+                  <p class="grey">(if you type 3 and 4)</p>
+                  <div class="dialog">
+                     <p class="dialog-title">This page says</p>
+                     <p>The sum is 7</p>
+                     <p class="dialog-buttons"><span class="dialog-ok">OK</span></p>
+                  </div>
+               </td>
+            </tr>
+         </table>
+         
+         <!-- This button runs the addition example from the JavaScript file. -->
+         <p><input type="button" id="try4" class="button" value="Try it"></p>
+         <p class="remember"><strong>Remember:</strong> without parseInt, "3" + "4" gives 34, not 7.</p>
+      </div>
+
+      <!-- This table shows the arithmetic operators and the result of each example. -->
+      <div class="box" id="operators">
+         <h2>5. Arithmetic operators</h2>
+         <table class="data">
+            <tr><th>Operator</th><th>Meaning</th><th>Example</th><th>Result</th></tr>
+            <tr><td>+</td><td>Addition</td><td>7 + 2</td><td>9</td></tr>
+            <tr><td>-</td><td>Subtraction</td><td>7 - 2</td><td>5</td></tr>
+            <tr><td>*</td><td>Multiplication</td><td>7 * 2</td><td>14</td></tr>
+            <tr><td>/</td><td>Division</td><td>7 / 2</td><td>3.5</td></tr>
+            <tr><td>%</td><td>Remainder</td><td>7 % 2</td><td>1</td></tr>
+         </table>
+         <p>* / and % are done first, then + and -. Use brackets to change the order.</p>
+         <p class="code">var a = 2 + 3 * 4;       // a is 14<br>var b = ( 2 + 3 ) * 4;   // b is 20</p>
+         <p class="remember"><strong>Remember:</strong> % gives the remainder after dividing: 7 % 2 is 1.</p>
+         
+         <!-- The answer is hidden until the visitor moves the mouse over this box. -->
+         <div class="check">
+            <p>Check yourself: What is ( 10 + 2 ) / 4 ?</p>
+            <p class="grey">(move the mouse here to see the answer)</p>
+            <p class="answer">3, because the brackets are done first: 12 / 4 = 3</p>
+         </div>
+      </div>
+
+      <!-- These links go to the previous and next lessons. -->
+      <section class="page_change">
+         <a href="css-layout.html">&larr; CSS Layout</a>
+         <a href="js-conditions.html">Next: JavaScript Conditions &rarr;</a>
+      </section>
+   </section>
+
+   <!-- The footer shows the group information and has a link back to the top. -->
+   <footer>
+      <p>WebSprout - Web Programming group project</p>
+      <p>Made by: [Member 1], [Member 2], [Member 3] - [Course code]</p>
+      <p><a href="#top">Back to top</a></p>
+   </footer>
+
+   </body>
+</html>

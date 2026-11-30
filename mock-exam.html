@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- mock-exam.html : Page 10 - Mock Final Exam (Person 3) -->
+<html lang="en">
+   <!-- This part sets the page title and links the CSS and JavaScript files. -->
+   <head>
+      <meta charset="utf-8">
+      <title>WebSprout - Mock Final Exam</title>
+      <link rel="stylesheet" type="text/css" href="style.css">
+      <script src="scripts/mock-exam.js"></script>
+   </head>
+
+   <body>
+
+   <!-- The header shows the website name. The top id is used by the Back to top link. -->
+   <header id="top">
+      <p class="logo">Web<span>Sprout</span></p>
+   </header>
+
+   <!-- This menu links all the pages. The lists inside it are for the dropdown menus. -->
+   <nav class="main_horizontal_menu">
+      <ul>
+         <li><a href="index.html">Home</a></li>
+         <li><span>HTML</span>
+            <ul>
+               <li><a href="p2.html">HTML Basics</a></li>
+               <li><a href="p3.html">HTML Forms</a></li>
+            </ul>
+         </li>
+         <li><span>CSS</span>
+            <ul>
+               <li><a href="css-basics.html">CSS Basics</a></li>
+               <li><a href="css-layout.html">CSS Layout</a></li>
+            </ul>
+         </li>
+         <li><span>JavaScript</span>
+            <ul>
+               <li><a href="js-basics.html">JS Basics</a></li>
+               <li><a href="js-conditions.html">JS Conditions</a></li>
+            </ul>
+         </li>
+         <li><span class="current">Practice</span>
+            <ul>
+               <li><a href="mistake-clinic.html">Mistake Clinic</a></li>
+               <li><a href="p4.html">Quick Revision</a></li>
+               <li><a href="mock-exam.html" class="current">Mock Exam</a></li>
+            </ul>
+         </li>
+      </ul>
+   </nav>
+
+   <!-- This is the title and short introduction at the top of the page. -->
+   <section class="banner heading">
+      <h1>Mock Final Exam</h1>
+      <p>9 practice questions: 3 HTML, 3 CSS and 3 JavaScript. You get your score and what to revise.</p>
+   </section>
+
+   <!-- This section contains the main content of the page. -->
+   <section class="content">
+       
+      <!-- This box explains how the mock exam works before the visitor starts. -->
+      <div class="box" id="rules">
+         <h2>How it works</h2>
+         <ol>
+            <li>Click <strong>Start the exam</strong>.</li>
+            <li>Each question opens in a pop-up box with 3 choices. Type 1, 2 or 3 and click OK.</li>
+            <li>Cancel, an empty answer or anything else is not accepted. The question is asked again (3 tries, then it counts as wrong).</li>
+            <li>At the end you see your total out of 9, your score for each subject and what to revise.</li>
+         </ol>
+         <p class="grey">A question looks like this:</p>
+         <!-- This is a sample of how the question pop-up looks, not an actual pop-up. -->
+         <div class="dialog">
+            <p class="dialog-title">This page says</p>
+            <p>Question 1 of 9<br><br>Which element makes the biggest heading?<br>1) &lt;h6&gt;<br>2) &lt;h1&gt;<br>3) &lt;head&gt;<br><br>Type 1, 2 or 3</p>
+            <p class="dialog-field">2</p>
+            <p class="dialog-buttons"><span class="dialog-ok">OK</span></p>
+         </div>
+         <p class="notice">These are practice questions written by our group, not real exam questions.</p>
+      </div>
+
+      <!-- This button starts the exam using the external JavaScript file. -->
+      <p><input type="button" id="startExam" class="button" value="Start the exam"></p>
+
+      <!-- This box contains the score table and the revision advice. -->
+      <div class="box" id="results">
+         <h2>Your results</h2>
+         
+         <!-- Each score has an id so JavaScript can update the correct cell. -->
+         <table class="data">
+            <tr><th>Subject</th><th>Score</th></tr>
+            <tr><td>HTML</td><td id="htmlScore">-</td></tr>
+            <tr><td>CSS</td><td id="cssScore">-</td></tr>
+            <tr><td>JavaScript</td><td id="jsScore">-</td></tr>
+            <tr><td><strong>Total</strong></td><td id="totalScore"><strong>-</strong></td></tr>
+         </table>
+         
+         <!-- JavaScript will change this message after the exam finishes. -->
+         <p class="score" id="message">Take the exam to see your results.</p>
+         
+         <!-- This list will show the topics that need more revision. -->
+         <h3>What to revise</h3>
+         <ul id="revise">
+            <li>Your weakest subject will appear here.</li>
+         </ul>
+      </div>
+
+      <!-- These links go to the revision page and the homepage. -->
+      <section class="page_change">
+         <a href="p4.html">&larr; Quick Revision</a>
+         <a href="index.html">Back to Home &rarr;</a>
+      </section>
+   </section>
+
+   <!-- The footer shows the group information and has a link back to the top. -->
+   <footer>
+      <p>WebSprout - Web Programming group project</p>
+      <p>Made by: [Member 1], [Member 2], [Member 3] - [Course code]</p>
+      <p><a href="#top">Back to top</a></p>
+   </footer>
+
+   </body>
+</html>

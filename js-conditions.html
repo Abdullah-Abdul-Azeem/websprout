@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<!-- js-conditions.html : Page 7 - JavaScript Conditions (Mohammed Shehaab) -->
+<html lang="en">
+   <!-- This part sets the page title and links the CSS and JavaScript files. -->
+   <head>
+      <meta charset="utf-8">
+      <title>WebSprout - JavaScript Conditions</title>
+      <link rel="stylesheet" type="text/css" href="style.css">
+      <script src="scripts/js-conditions.js"></script>
+   </head>
+
+   <body>
+
+   <!-- The header shows the website name. The top id is used by the Back to top link. -->
+   <header id="top">
+      <p class="logo">Web<span>Sprout</span></p>
+   </header>
+
+   <!-- This menu links all the pages. The lists inside it are for the dropdown menus. -->
+   <nav class="main_horizontal_menu">
+      <ul>
+         <li><a href="index.html">Home</a></li>
+         <li><span>HTML</span>
+            <ul>
+               <li><a href="p2.html">HTML Basics</a></li>
+               <li><a href="p3.html">HTML Forms</a></li>
+            </ul>
+         </li>
+         <li><span>CSS</span>
+            <ul>
+               <li><a href="css-basics.html">CSS Basics</a></li>
+               <li><a href="css-layout.html">CSS Layout</a></li>
+            </ul>
+         </li>
+         <li><span class="current">JavaScript</span>
+            <ul>
+               <li><a href="js-basics.html">JS Basics</a></li>
+               <li><a href="js-conditions.html" class="current">JS Conditions</a></li>
+            </ul>
+         </li>
+         <li><span>Practice</span>
+            <ul>
+               <li><a href="mistake-clinic.html">Mistake Clinic</a></li>
+               <li><a href="p4.html">Quick Revision</a></li>
+               <li><a href="mock-exam.html">Mock Exam</a></li>
+            </ul>
+         </li>
+      </ul>
+   </nav>
+
+   <!-- This is the title and short introduction at the top of the page. -->
+   <section class="banner heading">
+      <h1>JavaScript Conditions</h1>
+      <p>How JavaScript compares values and makes decisions with if and if...else.</p>
+   </section>
+
+   <!-- This section contains the main content of the page. -->
+   <section class="content">
+       
+      <!-- This table shows comparison operators with true and false examples. -->
+      <div class="box" id="compare">
+         <h2>1. Comparing values</h2>
+         <p>A comparison is always true or false.</p>
+         <table class="data">
+            <tr><th>Operator</th><th>Means</th><th>Example</th><th>Result</th></tr>
+            <tr><td>==</td><td>is equal to</td><td>5 == 5</td><td class="right">true</td></tr>
+            <tr><td>!=</td><td>is not equal to</td><td>5 != 5</td><td class="wrong">false</td></tr>
+            <tr><td>&gt;</td><td>is greater than</td><td>7 &gt; 3</td><td class="right">true</td></tr>
+            <tr><td>&lt;</td><td>is less than</td><td>7 &lt; 3</td><td class="wrong">false</td></tr>
+            <tr><td>&gt;=</td><td>is greater than or equal to</td><td>4 &gt;= 4</td><td class="right">true</td></tr>
+            <tr><td>&lt;=</td><td>is less than or equal to</td><td>9 &lt;= 4</td><td class="wrong">false</td></tr>
+         </table>
+         <p class="remember"><strong>Remember:</strong> = puts a value in a variable. == compares two values.</p>
+      </div>
+
+      <!-- This example shows what happens when the if condition is true or false. -->
+      <div class="box" id="if">
+         <h2>2. The if statement</h2>
+         <p>if runs the next statement only when the condition is true. When it is false, nothing happens.</p>
+         <table class="compare">
+            <tr><th class="col-label">Code</th><th class="col-label">What happens</th></tr>
+            <tr>
+               <td><p class="code">var input = window.prompt( "Enter your age" );<br>var age = parseInt( input );<br>if ( age &gt;= 18 )<br>&nbsp;&nbsp;&nbsp;window.alert( "You can vote." );</p></td>
+               <td>
+                  <table class="data">
+                     <tr><th>Value</th><th>Condition</th><th>Output</th></tr>
+                     <tr><td>age is 20</td><td class="right">20 &gt;= 18 is true</td><td>You can vote.</td></tr>
+                     <tr><td>age is 15</td><td class="wrong">15 &gt;= 18 is false</td><td>Nothing happens</td></tr>
+                  </table>
+               </td>
+            </tr>
+         </table>
+         <p class="remember"><strong>Remember:</strong> there is no semicolon after if ( ... )</p>
+      </div>
+
+      <!-- This example shows the two possible results of an if...else statement. -->
+      <div class="box" id="ifelse">
+         <h2>3. The if...else statement</h2>
+         <p>if...else chooses between two actions: one for true and one for false.</p>
+         <table class="compare">
+            <tr><th class="col-label">Code</th><th class="col-label">What happens</th></tr>
+            <tr>
+               <td><p class="code">var mark = 75;<br>if ( mark &gt;= 60 )<br>&nbsp;&nbsp;&nbsp;window.alert( "Passed" );<br>else<br>&nbsp;&nbsp;&nbsp;window.alert( "Failed" );</p></td>
+               <td>
+                  <table class="data">
+                     <tr><th>Value</th><th>Condition</th><th>Output</th></tr>
+                     <tr><td>mark is 75</td><td class="right">75 &gt;= 60 is true</td><td>Passed</td></tr>
+                     <tr><td>if mark is 40 instead</td><td class="wrong">40 &gt;= 60 is false</td><td>Failed</td></tr>
+                  </table>
+               </td>
+            </tr>
+         </table>
+         <p class="remember"><strong>Remember:</strong> exactly one of the two alerts runs, never both.</p>
+      </div>
+
+      <!-- This example uses else if to show different messages depending on the hour. -->
+      <div class="box" id="nested">
+         <h2>4. More than two choices: else if</h2>
+         <p>A time greeting (like the Chapter 6 example). getHours gives the hour from 0 to 23.</p>
+         <table class="compare">
+            <tr><th class="col-label">Code</th><th class="col-label">What happens</th></tr>
+            <tr>
+               <td><p class="code">var now = new Date();<br>var hour = now.getHours();<br>if ( hour &lt; 12 )<br>&nbsp;&nbsp;&nbsp;window.alert( "Good morning" );<br>else if ( hour &lt; 18 )<br>&nbsp;&nbsp;&nbsp;window.alert( "Good afternoon" );<br>else<br>&nbsp;&nbsp;&nbsp;window.alert( "Good evening" );</p></td>
+               <td>
+                  <table class="data">
+                     <tr><th>Value</th><th>Condition</th><th>Output</th></tr>
+                     <tr><td>hour is 9</td><td class="right">9 &lt; 12 is true</td><td>Good morning</td></tr>
+                     <tr><td>hour is 15</td><td class="right">15 &lt; 12 is false, 15 &lt; 18 is true</td><td>Good afternoon</td></tr>
+                     <tr><td>hour is 21</td><td class="wrong">both are false</td><td>Good evening</td></tr>
+                  </table>
+               </td>
+            </tr>
+         </table>
+         <p class="remember"><strong>Remember:</strong> JavaScript checks the conditions from the top. It runs the first matching part, or the final else if none match.</p>
+      </div>
+
+      <!-- These three boxes let the visitor predict the output before looking at the answer. -->
+      <div class="box" id="predict">
+         <h2>5. Predict the result</h2>
+         <p>What does each piece of code show? Think first, then move the mouse over the box.</p>
+         <table class="example">
+            <tr>
+               <td>
+                  <div class="check">
+                     <p class="code">var x = 8;<br>if ( x &gt; 10 )<br>&nbsp;&nbsp;&nbsp;window.alert( "A" );<br>else<br>&nbsp;&nbsp;&nbsp;window.alert( "B" );</p>
+                     <p class="grey">(move the mouse here to see the answer)</p>
+                     <p class="answer">B, because 8 &gt; 10 is false.</p>
+                  </div>
+               </td>
+               <td>
+                  <div class="check">
+                     <p class="code">var a = 4;<br>var b = 4;<br>if ( a != b )<br>&nbsp;&nbsp;&nbsp;window.alert( "Not equal" );<br>else<br>&nbsp;&nbsp;&nbsp;window.alert( "Equal" );</p>
+                     <p class="grey">(move the mouse here to see the answer)</p>
+                     <p class="answer">Equal, because 4 != 4 is false.</p>
+                  </div>
+               </td>
+               <td>
+                  <div class="check">
+                     <p class="code">var hour = 12;<br>if ( hour &lt; 12 )<br>&nbsp;&nbsp;&nbsp;window.alert( "Morning" );<br>else if ( hour &lt; 18 )<br>&nbsp;&nbsp;&nbsp;window.alert( "Afternoon" );</p>
+                     <p class="grey">(move the mouse here to see the answer)</p>
+                     <p class="answer">Afternoon, because 12 &lt; 12 is false and 12 &lt; 18 is true.</p>
+                  </div>
+               </td>
+            </tr>
+         </table>
+      </div>
+
+      <!-- This section lets the visitor enter a mark and check if it is a pass or fail. -->
+      <div class="box" id="checker">
+         <h2>6. Try it: pass or fail checker</h2>
+         <p>Click the button and type a mark from 0 to 100. The checker first makes sure the input is valid, then uses if...else to decide.</p>
+         <ul>
+            <li>Cancel or an empty box: not accepted</li>
+            <li>Not a number from 0 to 100: not accepted</li>
+            <li>60 or more: Pass. Below 60: Fail.</li>
+         </ul>
+         <!-- This button is used by the external JavaScript file to start the checker. -->
+         <p><input type="button" id="checkMark" class="button" value="Enter a mark"></p>
+         
+         <!-- JavaScript will put the result or warning here. -->
+         <p id="markResult">Your result will appear here.</p>
+         
+         <!-- This shows the example code as text, so it does not run from the HTML. -->
+         <p class="grey">The code:</p>
+         <p class="code">function checkMark()<br>{<br>&nbsp;&nbsp;&nbsp;var input = window.prompt( "Enter a mark from 0 to 100" );<br><br>&nbsp;&nbsp;&nbsp;// 1. check the input before comparing<br>&nbsp;&nbsp;&nbsp;if ( input == null )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;showResult( "You clicked Cancel. Click the button and type a mark.", "warning" );<br>&nbsp;&nbsp;&nbsp;else if ( input == "" )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;showResult( "You did not type anything. Please type a mark.", "warning" );<br>&nbsp;&nbsp;&nbsp;else<br>&nbsp;&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;var mark = parseInt( input );<br><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// 2. the mark must be a number from 0 to 100<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if ( mark &gt;= 0 &amp;&amp; mark &lt;= 100 )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// 3. now decide<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if ( mark &gt;= 60 )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;showResult( "Mark " + mark + ": Pass, because " + mark + " &gt;= 60 is true.", "right" );<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;showResult( "Mark " + mark + ": Fail, because " + mark + " &gt;= 60 is false.", "wrong" );<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;showResult( "That is not a mark from 0 to 100. Please try again.", "warning" );<br>&nbsp;&nbsp;&nbsp;}<br>}</p>
+      </div>
+
+      <!-- These links go to the previous and next pages. -->
+      <section class="page_change">
+         <a href="js-basics.html">&larr; JavaScript Basics</a>
+         <a href="mistake-clinic.html">Next: Mistake Clinic &rarr;</a>
+      </section>
+   </section>
+
+   <!-- The footer shows the group information and has a link back to the top. -->
+   <footer>
+      <p>WebSprout - Web Programming group project</p>
+      <p>Made by: [Member 1], [Member 2], [Member 3] - [Course code]</p>
+      <p><a href="#top">Back to top</a></p>
+   </footer>
+
+   </body>
+</html>
