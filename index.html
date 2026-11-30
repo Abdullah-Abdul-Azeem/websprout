@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Websprout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="top">
+        <p class="logo">Websprout</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li class="current"><span><a href="index.html">Home</a></span></li>
+
+            <li>
+                <span>HTML</span>
+                <ul>
+                    <li><a href="html-basics.html">HTML Basics</a></li>
+                    <li><a href="html-forms.html">HTML Forms<br>&amp; Multimedia</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <span>CSS</span>
+                <ul>
+                    <li><a href="css-basics.html">CSS Basics</a></li>
+                    <li><a href="css-layout.html">CSS Layout<br>&amp; Design</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <span>JavaScript</span>
+                <ul>
+                    <li><a href="js-basics.html">JavaScript<br>Basics</a></li>
+                    <li><a href="js-conditions.html">JavaScript<br>Conditions</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <span>Practice</span>
+                <ul>
+                    <li><a href="mistake-clinic.html">Mistake Clinic</a></li>
+                    <li><a href="revision.html">Quick<br>Revision</a></li>
+                    <li><a href="mock-exam.html">Mock Final<br>Exam</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="banner">
+        <p id="greeting"></p>
+        <h1>Web Programming Final Exam Revision</h1>
+        <p>This website helps revise HTML, CSS and JavaScript for the final exam.</p>
+        <p>Each lesson has examples, and you can test yourself with quizzes and a mock exam</p>
+
+        <a href="html-basics.html" class="button">Start learning</a>
+        <a href="revision.html" class="button">Quick revision</a>
+        <a href="mock-exam.html" class="button">Mock exam</a>
+    </section>
+
+    
+
+    <table class="cards">
+        <tr>
+            <td>
+                <div class="card">
+                    <p class="symbol">&lt;p&gt;</p>
+                    <h3>HTML</h3>
+                    <p class="grey">The structure of a web page: headings, links, images, lists, tables and forms.</p>
+                    <a href="html-basics.html">Go to HTML</a>
+                </div>
+            </td>
+            <td>
+                <div class="card">
+                    <p class="symbol">{ }</p>
+                    <h3>CSS</h3>
+                    <p class="grey">How a page looks: colours, spacing and layout.</p>
+                    <a href="css-basics.html">Go to CSS</a>
+                </div>
+            </td>
+            <td>
+                <div class="card">
+                    <p class="symbol">if ( )</p>
+                    <h3>JavaScript</h3>
+                    <p class="grey">What a page does: variables, input, output and conditions.</p>
+                    <a href="js-basics.html">Go to JavaScript</a>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+    <div class="box">
+        <p id="tip"></p>
+        <input type="button" id="newTip" value="Show another tip">
+    </div>
+
+    <table class="data">
+        <tr>
+            <th>Page</th>
+            <th>What it is for</th>
+        </tr>
+        <tr>
+            <td><a href="html-basics.html">HTML Basics</a></td>
+            <td>Headings, paragraphs, links, images, lists and tables</td>
+        </tr>
+        <tr>
+            <td><a href="html-forms.html">HTML Forms &amp; Multimedia</a></td>
+            <td>Forms, input types and a short quiz</td>
+        </tr>
+        <tr>
+            <td><a href="css-basics.html">CSS Basics</a></td>
+            <td>Colours, fonts, margins, padding and borders</td>
+        </tr>
+        <tr>
+            <td><a href="css-layout.html">CSS Layout &amp; Design</a></td>
+            <td>Selectors, positioning, hover and drop-down menus</td>
+        </tr>
+        <tr>
+            <td><a href="js-basics.html">JavaScript Basics</a></td>
+            <td>Variables, input, output and arithmetic</td>
+        </tr>
+        <tr>
+            <td><a href="js-conditions.html">JavaScript Conditions</a></td>
+            <td>Comparisons and if statements</td>
+        </tr>
+        <tr>
+            <td><a href="mistake-clinic.html">Mistake Clinic</a></td>
+            <td>Find the mistake in the code</td>
+        </tr>
+        <tr>
+            <td><a href="revision.html">Quick Revision</a></td>
+            <td>Short notes, flashcards and a Quick Check</td>
+        </tr>
+        <tr>
+            <td><a href="mock-exam.html">Mock Final Exam</a></td>
+            <td>Nine practice questions with a score</td>
+        </tr>
+    </table>
+
+    <footer>
+        <p>Websprout - Web Programming group project</p>
+        <p>Made by: abdulrahman, abdullah, shehaab</p>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+
+    <script src="scripts/home.js"></script>
+</body>
+</html>
