@@ -1,0 +1,1277 @@
+/* WebSprout - Combined stylesheet
+   Abdulrahman, Abdullah and Mohammed Shehaab
+   Shared styles first, followed by each member's page-specific styles. */
+
+/* START OF ABDULRAHMAN'S WORK */
+/* Shared website styles and HTML pages */
+
+/* Default spacing, text and colours */
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    background-color: #0b1020;
+    color: #e6e9f2;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+body {
+    margin: 0px;
+}
+
+h1 {
+    font-size: 38px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 24px;
+    color: white;
+    margin-bottom: 8px;
+}
+
+h3 {
+    font-size: 18px;
+    color: white;
+}
+
+p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+a {
+    color: #4de3f0;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Shared header and main navigation */
+
+header {
+    background-color: #0f1630;
+    padding: 16px 60px;
+    border-bottom: 1px solid #243056;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    margin: 0px;
+}
+
+.logo span {
+    margin: 0px;
+}
+
+header + nav {
+    background-color: #0b1226;
+    padding: 0px 60px;
+}
+
+header + nav ul {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+header + nav > ul > li {
+    display: inline-block;
+    position: relative;
+    padding: 12px 14px;
+    vertical-align: top;
+}
+
+header + nav span {
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+header + nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+header + nav a:hover {
+    color: #4de3f0;
+}
+
+header + nav li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    background-color: #141b30;
+    border: 1px solid #243056;
+    min-width: 200px;
+    z-index: 100;
+}
+
+header + nav li ul li {
+    display: block;
+    padding: 9px 14px;
+}
+
+header + nav > ul > li:hover > ul,
+header + nav > ul > li:focus-within > ul {
+    display: block;
+}
+
+header + nav a:focus,
+header + nav a:hover {
+    color: #4de3f0;
+}
+
+header + nav li.current > span,
+header + nav li.current > span > a,
+header + nav li.current > a,
+header + nav .current {
+    color: #4de3f0;
+}
+
+/* One banner design for both banner and heading classes */
+
+.banner,
+.heading {
+    background-color: #0f1630;
+    background-image: url(banner.png);
+    background-repeat: repeat;
+    padding: 50px 60px;
+    border-bottom: 1px solid #243056;
+    overflow: hidden;
+}
+
+.banner h1,
+.heading h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 6px black;
+    position: relative;
+    animation: slideIn 1s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        left: -80px;
+        opacity: 0;
+    }
+
+    to {
+        left: 0px;
+        opacity: 1;
+    }
+}
+
+/* Main content and lesson boxes */
+
+.content {
+    padding: 30px 60px;
+}
+
+.box {
+    background-color: #141b30;
+    border: 1px solid #243056;
+    padding: 20px 24px;
+    margin: 20px 0px;
+}
+
+/* Some CSS pages put their lesson boxes directly inside the body. */
+body > .box,
+section.clinic > .box {
+    margin: 20px 60px;
+}
+
+body > h2 {
+    margin: 20px 60px 8px;
+}
+
+body > table.cards,
+body > table.data {
+    width: calc(100% - 120px);
+    margin: 20px auto;
+}
+
+.box > ul,
+.box > ol {
+    margin: 10px 0px 15px 25px;
+}
+
+ol {
+    margin: 10px 0px 24px 24px;
+}
+
+ol li {
+    margin-bottom: 6px;
+}
+
+ol li a {
+    color: #4de3f0;
+}
+
+/* Shared code, output boxes and reminders */
+
+p.code,
+td.code,
+blockquote {
+    background-color: black;
+    color: #ffc857;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.8;
+    padding: 14px;
+    overflow-wrap: break-word;
+}
+
+p.code,
+blockquote {
+    margin: 10px 0px;
+}
+
+.sample,
+.output-box {
+    background-color: white;
+    color: black;
+    font-family: "Times New Roman", serif;
+    border: 1px solid #243056;
+    padding: 14px;
+    min-height: 60px;
+}
+
+.sample h1,
+.sample h2,
+.sample h3,
+.output-box h1,
+.output-box h2,
+.output-box h3 {
+    color: black;
+    margin: 4px 0px;
+}
+
+.sample p,
+.output-box p {
+    margin: 5px 0px;
+    font-size: 15px;
+}
+
+.output-box a {
+    color: #0057d8;
+}
+
+.output-box ul,
+.output-box ol {
+    margin: 4px 0px 4px 18px;
+    color: black;
+}
+
+.output-box table {
+    font-size: 13px;
+    border-collapse: collapse;
+}
+
+.output-box th,
+.output-box td {
+    padding: 4px 8px;
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+}
+
+.output-box th {
+    background-color: #dddddd;
+}
+
+.remember,
+q {
+    border-left: 4px solid #4de3f0;
+    background-color: #10172b;
+    padding: 8px 14px;
+    margin: 14px 0px;
+    font-size: 14px;
+}
+
+q {
+    display: block;
+    quotes: none;
+    font-weight: bold;
+}
+
+.notice {
+    background-color: #141b30;
+    border-left: 4px solid #ffc857;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.check {
+    border: 1px dashed #4de3f0;
+    padding: 12px 16px;
+    margin: 14px 0px;
+    cursor: default;
+}
+
+.hint {
+    color: #9aa3bd;
+    font-size: 13px;
+    margin: 4px 0px;
+}
+
+.answer {
+    display: none;
+    color: #ffc857;
+    font-weight: bold;
+    margin: 6px 0px;
+}
+
+.check:hover .answer {
+    display: block;
+}
+
+.grey {
+    color: #9aa3bd;
+    font-size: 14px;
+}
+
+/* Shared information and comparison tables */
+
+table.data,
+table.compare,
+table.example,
+table.examples,
+.box > table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0px 20px;
+}
+
+.data th,
+.examples th,
+.box > table > thead > tr > th,
+.box > table > tbody > tr > th {
+    background-color: #243056;
+    color: white;
+    text-align: left;
+    padding: 10px 12px;
+}
+
+.data td,
+.examples td,
+.box > table > tbody > tr > td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #243056;
+}
+
+/* Only direct cells are styled, so nested example tables keep their own design. */
+table.example > tbody > tr > td,
+table.compare > tbody > tr > td,
+table.examples > tbody > tr > td {
+    width: 50%;
+    vertical-align: top;
+    padding: 8px;
+    border-bottom: 0px;
+}
+
+/* HTML Basics uses a code cell rather than a code paragraph. */
+table.example > tbody > tr > td.code {
+    padding: 14px;
+}
+
+/* The CSS lesson tables use three columns. */
+table.examples > tbody > tr > td,
+table.examples > thead > tr > th {
+    width: 33.33%;
+}
+
+.data caption {
+    text-align: left;
+    color: #9aa3bd;
+    padding-bottom: 6px;
+    font-size: 14px;
+}
+
+/* Shared buttons, quiz feedback and page navigation */
+
+a.button,
+input.button,
+button.button,
+#newTip,
+#finish,
+#again,
+#seeResult,
+#startAgain,
+#check > button,
+section.clinic #reset,
+form input[type="submit"],
+form input[type="reset"] {
+    display: inline-block;
+    background-color: #4de3f0;
+    color: #0b1020;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 18px;
+    margin: 8px 10px 8px 0px;
+    border: 1px solid #4de3f0;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.button:hover,
+input.button:hover,
+button.button:hover,
+#newTip:hover,
+#finish:hover,
+#again:hover,
+#seeResult:hover,
+#startAgain:hover,
+#check > button:hover,
+section.clinic #reset:hover,
+form input[type="submit"]:hover,
+form input[type="reset"]:hover {
+    background-color: #ffc857;
+    color: #0b1020;
+    box-shadow: 0px 0px 10px #4de3f0;
+    text-decoration: none;
+}
+
+.question input[type="button"],
+.question button,
+.choice {
+    background-color: transparent;
+    color: #4de3f0;
+    border: 1px solid #4de3f0;
+    padding: 8px 14px;
+    margin: 8px 6px 8px 0px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.question input[type="button"]:hover,
+.question button:hover,
+.choice:hover {
+    background-color: #4de3f0;
+    color: #0b1020;
+}
+
+.question button.correct,
+.question input.correct {
+    background-color: transparent;
+    border-color: transparent;
+    color: #5cff8a;
+    font-weight: bold;
+    cursor: default;
+}
+
+.question button.wrong,
+.question input.wrong {
+    background-color: transparent;
+    border-color: transparent;
+    color: #ff7a6b;
+    font-weight: bold;
+    cursor: default;
+}
+
+.correct,
+.right {
+    color: #5cff8a;
+    font-weight: bold;
+}
+
+.wrong {
+    color: #ff7a6b;
+    font-weight: bold;
+}
+
+.warning {
+    color: #ffc857;
+}
+
+.score {
+    font-weight: bold;
+    font-size: 18px;
+    margin: 14px 0px;
+}
+
+.question {
+    background-color: #141b30;
+    border: 1px solid #243056;
+    padding: 14px 16px;
+    margin: 12px 0px;
+}
+
+/* Same appearance for previous/next links and CSS lesson jump links. */
+.page_change {
+    text-align: center;
+    margin: 15px 0px;
+    padding: 10px 0px;
+}
+
+.page_change a,
+.sub_horizontal_menu a {
+    display: inline-block;
+    margin: 4px 6px;
+    padding: 10px 18px;
+    border: 1px solid #52586e;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #4de3f0;
+}
+
+.page_change a:hover,
+.sub_horizontal_menu a:hover {
+    background-color: #4de3f0;
+    color: #0b1020;
+    box-shadow: 0px 0px 10px #4de3f0;
+    text-decoration: none;
+}
+
+footer {
+    background-color: #0f1630;
+    border-top: 1px solid #243056;
+    padding: 24px 60px;
+    margin-top: 40px;
+    text-align: center;
+    color: #9aa3bd;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 6px 0px;
+}
+
+footer a {
+    color: #4de3f0;
+}
+
+/* Abdulrahman - Homepage cards and tip */
+
+table.cards {
+    width: 100%;
+    border-spacing: 14px;
+    border-collapse: separate;
+}
+
+.cards td {
+    width: 33%;
+    vertical-align: top;
+}
+
+.card {
+    height: 200px;
+    background-color: #141b30;
+    border: 1px solid #243056;
+    border-top: 4px solid #4de3f0;
+    padding: 18px;
+}
+
+.card:hover {
+    box-shadow: 0px 0px 14px #4de3f0;
+}
+
+.card .symbol {
+    font-family: "Courier New", monospace;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffc857;
+    margin-bottom: 8px;
+}
+
+#tip {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+/* Abdulrahman - HTML forms and multimedia */
+
+form {
+    max-width: 700px;
+    width: 100%;
+    background-color: #141b30;
+    border: 1px solid #243056;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 14px;
+    margin-bottom: 4px;
+}
+
+label.inline {
+    display: inline;
+    font-weight: normal;
+    margin-right: 12px;
+}
+
+figure {
+    margin: 15px 0px;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    font-size: 13px;
+    color: #9aa3bd;
+    margin-top: 6px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="number"],
+form input[list],
+form input[type="password"],
+form input[type="date"],
+form input[type="file"],
+form textarea {
+    background-color: #0b1020;
+    color: #e6e9f2;
+    border: 1px solid #243056;
+    padding: 7px;
+    width: 95%;
+    font-size: 14px;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="number"]:focus,
+form input[list]:focus,
+form textarea:focus {
+    border: 2px solid #4de3f0;
+    outline: none;
+}
+
+/* Abdulrahman - Quick Revision flashcards and notes */
+
+.memorize {
+    font-family: "Courier New", monospace;
+    background-color: black;
+    color: #ffc857;
+    border-left: 4px solid #ffc857;
+    padding: 12px;
+    margin: 10px 0px;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+table.flash {
+    width: 100%;
+    border-spacing: 10px;
+    border-collapse: separate;
+    margin: 10px 0px;
+}
+
+.flash td {
+    width: 33%;
+    height: 70px;
+    text-align: center;
+    background-color: #141b30;
+    border: 1px solid #243056;
+    cursor: default;
+    vertical-align: middle;
+}
+
+.flash .term {
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    color: #ffc857;
+    margin: 0px;
+}
+
+.flash .meaning {
+    display: none;
+    margin: 0px;
+}
+
+.flash td:hover {
+    background-color: #4de3f0;
+    color: #0b1020;
+}
+
+.flash td:hover .term {
+    display: none;
+}
+
+.flash td:hover .meaning {
+    display: block;
+    color: #0b1020;
+    font-weight: bold;
+}
+
+table.flash > tbody > tr > td {
+    width: 33.33%;
+    height: 70px;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #243056;
+}
+
+/* END OF ABDULRAHMAN'S WORK */
+
+
+/* START OF ABDULLAH'S WORK */
+/* CSS Basics, CSS Layout and Mistake Clinic */
+
+/* CSS property examples: keep the colours and sizes used in the lessons */
+
+.red-text {
+    color: red;
+}
+
+.yellow-back {
+    background-color: yellow;
+}
+
+.big-font {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.blue-border {
+    border: 3px solid blue;
+}
+
+.grey-box {
+    background-color: #cccccc;
+}
+
+p.with-margin {
+    margin: 25px;
+}
+
+p.with-padding {
+    padding: 20px;
+}
+
+.examples blockquote {
+    margin: 0px;
+}
+
+/* The example classes must override the normal sample paragraph style. */
+.sample p.big-font {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.sample p.with-margin {
+    margin: 25px;
+}
+
+/* CSS lesson jump links */
+
+.sub_horizontal_menu {
+    text-align: center;
+    margin: 0px 60px;
+    padding: 10px 0px;
+}
+
+.sub_horizontal_menu ul {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.sub_horizontal_menu li {
+    display: inline-block;
+    margin: 0px;
+    padding: 0px;
+}
+
+/* CSS layout demonstrations */
+
+.display {
+    width: 100%;
+    margin: 20px 0px;
+    font-size: 0px;
+}
+
+.display blockquote,
+.display .output {
+    display: inline-block;
+    vertical-align: top;
+    width: 48%;
+    min-height: 190px;
+    margin: 0px;
+}
+
+.display .output {
+    position: relative;
+    padding: 10px 10px 30px;
+    background-color: white;
+    color: black;
+    font-size: 20px;
+}
+
+.output h3 {
+    color: black;
+    text-shadow: 3px 3px 4px #888888;
+}
+
+.boxshadow {
+    padding: 10px;
+    box-shadow: 5px 5px 10px #888888;
+}
+
+.positioning_box1 {
+    width: 175px;
+    height: 65px;
+    color: black;
+    display: block;
+    background-color: aqua;
+    border: solid 1px black;
+    position: relative;
+    margin: 0px;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+.positioning_box2 {
+    width: 175px;
+    height: 65px;
+    color: black;
+    display: block;
+    background-color: orange;
+    border: solid 1px black;
+    position: relative;
+    left: 60px;
+    top: 10px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.positioning_box3 {
+    width: 175px;
+    height: 65px;
+    color: black;
+    display: block;
+    background-color: orange;
+    border: solid 1px black;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.positioning_box4 {
+    width: 175px;
+    height: 65px;
+    color: black;
+    display: block;
+    background-color: orange;
+    border: solid 1px black;
+    position: relative;
+    left: 40px;
+    top: -30px;
+    margin: 0px;
+    box-sizing: border-box;
+    z-index: 2;
+}
+
+.block {
+    display: block;
+    background-color: white;
+    color: black;
+    padding: 10px;
+    padding-bottom: 30px;
+}
+
+.block div {
+    border: solid 2px blue;
+}
+
+.block span {
+    border: solid 2px red;
+}
+
+.hover-demo {
+    font-size: 15px;
+}
+
+.hover-demo-links {
+    margin: 0px;
+    padding: 0px;
+}
+
+.hover-demo-links a {
+    display: inline-block;
+    margin: 0px 10px 15px 0px;
+    padding: 10px 15px;
+    color: blue;
+}
+
+.hover-demo-links a:hover {
+    color: white;
+    background-color: blue;
+}
+
+.hover-box {
+    margin: 0px;
+    padding: 12px;
+    border: 1px dashed black;
+    color: black;
+}
+
+.hover-box p {
+    display: none;
+    margin: 0px;
+    color: green;
+    font-weight: bold;
+}
+
+.hover-box:hover p {
+    display: block;
+}
+
+.dropdown-demo {
+    font-size: 15px;
+    z-index: 1;
+}
+
+.dropdown-demo ul {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.dropdown-demo .demo-menu > li {
+    display: inline-block;
+    position: relative;
+    margin: 0px;
+    padding: 0px;
+}
+
+.dropdown-demo .demo-menu a {
+    display: block;
+    margin: 0px;
+    padding: 12px 20px;
+    background-color: #131b30;
+    color: aqua;
+    text-decoration: none;
+    border: 1px solid #2a3658;
+}
+
+.dropdown-demo .demo-menu a:hover {
+    background-color: aqua;
+    color: black;
+}
+
+.dropdown-demo .demo-menu li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    width: 160px;
+    margin: 0px;
+    padding: 0px;
+    background-color: #131b30;
+    z-index: 10;
+}
+
+.dropdown-demo .demo-menu li:hover > ul,
+.dropdown-demo .demo-menu li:focus-within > ul {
+    display: block;
+}
+
+.dropdown-demo .demo-menu li ul li {
+    display: block;
+    margin: 0px;
+    padding: 0px;
+}
+
+.dropdown-demo .demo-menu li ul a {
+    padding: 10px 15px;
+}
+
+.print-examples {
+    display: flex;
+    gap: 20px;
+}
+
+.print-example {
+    width: 50%;
+}
+
+/* Only CSS print demonstration images fill their containers. */
+.print-example img {
+    width: 100%;
+    height: auto;
+}
+
+.box img {
+    max-width: 100%;
+}
+
+/* Mistake Clinic keeps its own result and reset spacing. */
+section.clinic {
+    margin: 0px;
+}
+
+q.clinic {
+    margin: 0px 60px 20px;
+}
+
+section.clinic #reset {
+    margin-left: 60px;
+    width: 130px;
+}
+
+section.clinic #score {
+    margin: 15px 60px;
+}
+
+/* END OF ABDULLAH'S WORK */
+
+
+/* START OF MOHAMMED'S WORK */
+/* JavaScript Basics, JavaScript Conditions and Mock Exam */
+
+/* JavaScript code and expected output */
+
+table.compare > tbody > tr > th.col-label,
+table.compare > thead > tr > th.col-label {
+    background-color: transparent;
+    text-align: left;
+    color: #9aa3bd;
+    font-weight: normal;
+    padding: 8px;
+    border-bottom: 0px;
+}
+
+.sample h1 {
+    color: black;
+    font-size: 1.5em;
+    margin: 5px;
+}
+
+/* JavaScript alert and prompt illustrations */
+
+.dialog {
+    background-color: white;
+    color: black;
+    border: 1px solid #999999;
+    width: 300px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 5px 15px;
+    margin: 10px 0px;
+    font-family: Arial, sans-serif;
+}
+
+.dialog p {
+    margin: 8px 0px;
+}
+
+.dialog-title {
+    color: #666666;
+    font-size: small;
+}
+
+.dialog-field {
+    border: 1px solid #999999;
+    padding: 4px;
+}
+
+.dialog-buttons {
+    text-align: right;
+}
+
+.dialog-ok {
+    background-color: #1a73e8;
+    color: white;
+    padding: 3px 14px;
+    margin: 0px;
+}
+
+/* Three prediction questions, separate from the two-column HTML examples */
+
+#predict table.example > tbody > tr > td {
+    width: 33.33%;
+    vertical-align: top;
+    padding: 6px;
+    border-bottom: 0px;
+}
+
+#predict .check {
+    margin: 0px;
+}
+
+#predict .check p {
+    margin: 8px 0px;
+}
+
+#revise a {
+    color: #4de3f0;
+}
+
+#revise a:hover {
+    color: white;
+}
+
+/* END OF MOHAMMED'S WORK */
+
+
+/* START OF SHARED PRINT AND RESPONSIVE STYLES */
+/* Printing - keeps Quick Revision readable on paper */
+
+@media print {
+
+    nav,
+    .noprint {
+        display: none;
+    }
+
+    html,
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    header,
+    footer {
+        background-color: white;
+        color: black;
+    }
+
+    .logo {
+        color: black;
+    }
+
+    .box {
+        background-color: white;
+        border: 1px solid black;
+    }
+
+    h1,
+    h2,
+    h3,
+    p,
+    li {
+        color: black;
+    }
+
+    a,
+    footer a {
+        color: black;
+    }
+
+    .banner,
+    .heading {
+        background-image: none;
+        background-color: white;
+    }
+
+    .banner h1,
+    .heading h1 {
+        color: black;
+        text-shadow: none;
+        animation: none;
+    }
+
+    .memorize {
+        background-color: white;
+        color: black;
+        border: 1px solid black;
+    }
+
+    .flash td {
+        background-color: white;
+        border: 1px solid black;
+        color: black;
+    }
+
+    .flash .term {
+        color: black;
+    }
+
+    .flash .meaning {
+        display: none;
+    }
+
+    .data th {
+        background-color: #dddddd;
+        color: black;
+    }
+}
+
+/* Smaller screens - reduce side spacing without changing lesson content */
+
+@media screen and (max-width: 700px) {
+    header,
+    header + nav,
+    footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .banner,
+    .heading,
+    .content {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .banner h1,
+    .heading h1 {
+        font-size: 30px;
+    }
+
+    header + nav > ul > li {
+        padding: 10px 8px;
+    }
+
+    body > .box,
+    section.clinic > .box,
+    body > h2,
+    q.clinic,
+    .sub_horizontal_menu {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    body > table.cards,
+    body > table.data {
+        width: calc(100% - 40px);
+    }
+
+    .cards td {
+        display: block;
+        width: 100%;
+    }
+
+    .card {
+        height: auto;
+        min-height: 180px;
+    }
+
+    .box {
+        padding: 16px;
+    }
+}
+
+/* END OF SHARED PRINT AND RESPONSIVE STYLES */
+
+/* End of WebSprout stylesheet */
