@@ -75,42 +75,47 @@ header {
     margin: 0px;
 }
 
-header + nav {
+.main_horizontal_menu {
     background-color: #0b1226;
     padding: 0px 60px;
 }
 
-header + nav ul {
+.main_horizontal_menu ul {
     list-style: none;
     margin: 0px;
     padding: 0px;
 }
 
-header + nav > ul > li {
+.main_horizontal_menu > ul > li {
     display: inline-block;
     position: relative;
     padding: 12px 14px;
     vertical-align: top;
 }
 
-header + nav span {
+.main_horizontal_menu span {
     color: white;
     font-weight: bold;
     font-size: 14px;
     cursor: pointer;
 }
 
-header + nav a {
+.main_horizontal_menu a {
     color: white;
     text-decoration: none;
     font-size: 14px;
 }
 
-header + nav a:hover {
+/* Make the top-level links as bold as the menu headings. */
+.main_horizontal_menu > ul > li > a {
+    font-weight: bold;
+}
+
+.main_horizontal_menu a:hover {
     color: #4de3f0;
 }
 
-header + nav li ul {
+.main_horizontal_menu li ul {
     display: none;
     position: absolute;
     top: 100%;
@@ -121,25 +126,25 @@ header + nav li ul {
     z-index: 100;
 }
 
-header + nav li ul li {
+.main_horizontal_menu li ul li {
     display: block;
     padding: 9px 14px;
 }
 
-header + nav > ul > li:hover > ul,
-header + nav > ul > li:focus-within > ul {
+.main_horizontal_menu > ul > li:hover > ul,
+.main_horizontal_menu > ul > li:focus-within > ul {
     display: block;
 }
 
-header + nav a:focus,
-header + nav a:hover {
+.main_horizontal_menu a:focus,
+.main_horizontal_menu a:hover {
     color: #4de3f0;
 }
 
-header + nav li.current > span,
-header + nav li.current > span > a,
-header + nav li.current > a,
-header + nav .current {
+.main_horizontal_menu li.current > span,
+.main_horizontal_menu li.current > span > a,
+.main_horizontal_menu li.current > a,
+.main_horizontal_menu .current {
     color: #4de3f0;
 }
 
@@ -447,6 +452,15 @@ form input[type="reset"]:hover {
     color: #0b1020;
     box-shadow: 0px 0px 10px #4de3f0;
     text-decoration: none;
+}
+
+/* Keep homepage buttons simple, without underlining or a glow. */
+.banner a.button,
+.banner a.button:hover,
+#newTip,
+#newTip:hover {
+    text-decoration: none;
+    box-shadow: none;
 }
 
 .question input[type="button"],
@@ -788,6 +802,11 @@ p.with-padding {
     padding: 10px 0px;
 }
 
+/* Menus inside the main content already have side spacing. */
+.content .sub_horizontal_menu {
+    margin: 0px;
+}
+
 .sub_horizontal_menu ul {
     list-style: none;
     margin: 0px;
@@ -1039,8 +1058,15 @@ section.clinic #reset {
     width: 130px;
 }
 
+/* Align the score heading with the lesson boxes and reset button. */
+section.clinic > h2 {
+    font-size: 18px;
+    margin: 15px 60px 8px;
+}
+
 section.clinic #score {
-    margin: 15px 60px;
+    margin: 0px;
+    padding: 0px;
 }
 
 /* END OF ABDULLAH'S WORK */
@@ -1221,7 +1247,7 @@ table.compare > thead > tr > th.col-label {
 
 @media screen and (max-width: 700px) {
     header,
-    header + nav,
+    .main_horizontal_menu,
     footer {
         padding-left: 20px;
         padding-right: 20px;
@@ -1239,7 +1265,7 @@ table.compare > thead > tr > th.col-label {
         font-size: 30px;
     }
 
-    header + nav > ul > li {
+    .main_horizontal_menu > ul > li {
         padding: 10px 8px;
     }
 
@@ -1247,9 +1273,14 @@ table.compare > thead > tr > th.col-label {
     section.clinic > .box,
     body > h2,
     q.clinic,
+    section.clinic > h2,
     .sub_horizontal_menu {
         margin-left: 20px;
         margin-right: 20px;
+    }
+
+    section.clinic #reset {
+        margin-left: 20px;
     }
 
     body > table.cards,
