@@ -17,11 +17,11 @@ function checkMark()
    // 1. check the input before comparing
    if ( input == null )
       showResult( "You clicked Cancel. Click the button and type a mark.", "warning" );
-   else if ( input == "" )
+   else if ( input.trim() == "" )
       showResult( "You did not type anything. Please type a mark.", "warning" );
    else
    {
-      var mark = parseInt( input );
+      var mark = Number( input );
 
       // 2. the mark must be a number from 0 to 100
       if ( mark >= 0 && mark <= 100 )
