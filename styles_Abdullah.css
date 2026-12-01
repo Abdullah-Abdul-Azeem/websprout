@@ -1,155 +1,3 @@
-
-html {
-    background-color: rgb(11, 16, 32);
-    color: white;
-    font-family: sans-serif;
-    margin: 0px;
-}
-
-body {
-    margin: 0px;
-}
-
-* {
-    margin: 20px;
-}
-
-h1 {
-    font-size: 45px;
-}
-
-h2 {
-    margin-left: 40px;
-    margin-right: 40px;
-    font-size: 25px;
-}
-
-.box h2 {
-    margin-left: 20px;
-    margin-right: 0px;
-}
-
-
-header{
-    background-color: #0f1630;
-    padding: 16px 60px;
-    border-bottom: 1px solid #243056;
-
-}
-
-.logo{
-    font-size: 22px;
-    font-weight: bold;
-    margin: 0;
-    color: #ffffff;
-}
-
-nav{
-    background-color: #0b1226;
-    padding: 0 60px;
-
-}
-
-nav ul{
-    list-style: none;
-    margin: 0;
-    padding: 0;
-
-}
-
-nav > ul > li{
-    display: inline;
-    position: relative;
-    padding: 12px 14px;
-
-}
-
-nav span{
-    color: #ffffff;
-    font-weight: bold;
-    font-size: 14px;
-    cursor: pointer;
-}
-
-nav a{
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-
-}
-
-nav a:hover{
-    color: #4de3f0;
-}
-
-nav li ul{
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    background-color: #141b30;
-    border: 1px solid #243056;
-    min-width: 210px;
-    z-index: 10;
-}
-
-nav li ul li {
-    display: block;
-    padding: 9px 14px;
-
-}
-
-nav li:hover ul{
-    display: block;
-    padding: 0%;
-    margin: 0;
-}
-
-nav li.current > span {
-    color: #4de3f0;
-}
-h3 {
-    font-size: 20px;
-}
-
-p {
-    font-size: 15px;
-}
-
-.page_change {
-    text-align: center;
-    margin: 0px;
-    padding-top: 15px;
-    padding-bottom: 15px;
-}
-
-.page_change a {
-    margin-left: 10px;
-    margin-right: 10px;
-    padding-left: 20px;
-    padding-right: 20px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    border: 1px solid #52586e;
-    border-radius: 10px;
-    text-decoration: none;
-    color: aqua;
-}
-
-.page_change a:hover {
-    background-color: aqua;
-    color: black;
-    box-shadow: 0px 0px 15px 5px aqua;
-}
-
-.examples {
-    width: 100%;
-}
-
-.examples th {
-    width: 33%;
-}
-
 .red-text {
     color: red;
 }
@@ -168,18 +16,6 @@ p {
     border: 3px solid blue;
 }
 
-.sample {
-    background-color: #ffffff;
-    color: #000000;
-    font-family: "Times New Roman", serif;
-    padding: 10px;
-    border: 1px solid #2a3658;
-}
-
-.sample p {
-    margin: 5px 0px;
-}
-
 .grey-box {
     background-color: #cccccc;
 }
@@ -192,156 +28,40 @@ p.with-padding {
     padding: 20px;
 }
 
-.examples td {
-    border-bottom: 0px;
-}
-
-blockquote {
-    font-family: monospace;
-    color: orange;
-    font-size: 15px;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    padding-left: 20px;
-    padding-right: 20px;
-    padding-top: 15px;
-    padding-bottom: 25px;
-    background-color: black;
-}
-
 .examples blockquote {
     margin: 0px;
 }
 
-q {
-    quotes: none;
+.sample p.big-font {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
     font-weight: bold;
-    background-color: rgb(26, 36, 64);
-    border-left: 3px solid aqua;
-    padding: 10px;
 }
 
-.sub_horizontal_menu a {
-    color: aqua;
-    font-size: 15px;
-}
-
-.sub_horizontal_menu a:hover {
-    box-shadow: 0px 0px 15px 5px aqua;
+.sample p.with-margin {
+    margin: 25px;
 }
 
 .sub_horizontal_menu {
     text-align: center;
+    margin: 0px 60px;
+    padding: 10px 0px;
+}
+
+.content .sub_horizontal_menu {
     margin: 0px;
-    padding-top: 15px;
-    padding-bottom: 15px;
-    overflow: hidden;
 }
 
 .sub_horizontal_menu ul {
-    margin: 0px;
-    padding: 0px;
-    overflow: hidden;
-}
-
-.sub_horizontal_menu li {
-    display: block;
-    float: left;
-    width: 16.66%;
-    margin: 0px;
-    padding: 0px;
-}
-
-.sub_horizontal_menu a {
-    display: block;
-    margin-left: 10px;
-    margin-right: 10px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    border: 1px solid #52586e;
-    border-radius: 10px;
-    text-decoration: none;
-    color: aqua;
-}
-
-.sub_horizontal_menu a:hover {
-    background-color: aqua;
-    color: black;
-}
-
-.heading {
-    background-image: url(banner.png);
-    padding-top: 10px;
-    padding-left: 40px;
-    padding-right: 20px;
-    padding-bottom: 35px;
-    margin: 0px;
-    height: 112px;
-    background-origin: border-box;
-}
-
-.main_horizontal_menu {
-    height: 25px;
-    background-color: #0e152e;
-}
-
-.main_horizontal_menu ul {
     list-style: none;
     margin: 0px;
     padding: 0px;
 }
 
-.main_horizontal_menu > ul > li {
+.sub_horizontal_menu li {
     display: inline-block;
-    position: relative;
     margin: 0px;
     padding: 0px;
-}
-
-.main_horizontal_menu a,
-.main_horizontal_menu span {
-    display: block;
-    padding-left: 100px;
-    color: white;
-    text-decoration: none;
-}
-
-.main_horizontal_menu li ul {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0px;
-    width: 100px;
-    padding-top: 5px;
-    background-color: rgba(36, 36, 47, 0.968);
-    z-index: 100;
-}
-
-.main_horizontal_menu li:hover ul {
-    display: block;
-}
-
-.main_horizontal_menu li ul li {
-    display: block;
-}
-
-th,
-td {
-    border-bottom: 1px solid #ddd;
-    border-left: 0px;
-    border-right: 0px;
-    padding: 10px;
-    text-align: left;
-}
-
-th {
-    background-color: rgb(85, 100, 141);
-}
-strong {
-    margin: 0px;
-}
-.box table {
-    width: 70%;
 }
 
 .display {
@@ -350,33 +70,28 @@ strong {
     font-size: 0px;
 }
 
-.display blockquote {
+.display blockquote,
+.display .output {
     display: inline-block;
     vertical-align: top;
-    width: 48%;
-    height: 150px;
-    margin: 0px;
-    box-sizing: border-box;
-    font-size: 15px;
-}
-
-.output {
-    display: inline-block;
-    vertical-align: top;
-    position: relative;
     width: 48%;
     min-height: 190px;
     margin: 0px;
-    padding: 10px;
-    padding-bottom: 30px;
-    box-sizing: border-box;
+}
+
+.display .output {
+    position: relative;
+    padding: 10px 10px 30px;
     background-color: white;
     color: black;
     font-size: 20px;
 }
-.output h3{
+
+.output h3 {
+    color: black;
     text-shadow: 3px 3px 4px #888888;
 }
+
 .boxshadow {
     padding: 10px;
     box-shadow: 5px 5px 10px #888888;
@@ -453,7 +168,6 @@ strong {
 .block span {
     border: solid 2px red;
 }
-
 
 .hover-demo {
     font-size: 15px;
@@ -554,20 +268,6 @@ strong {
     padding: 10px 15px;
 }
 
-
-.box {
-    border: 1px solid #52586e;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    margin-left: 40px;
-    margin-right: 40px;
-    padding-left: 20px;
-    padding-right: 20px;
-    padding-top: 15px;
-    padding-bottom: 25px;
-    background-color: rgb(19, 27, 48);
-}
-
 .print-examples {
     display: flex;
     gap: 20px;
@@ -576,53 +276,35 @@ strong {
 .print-example {
     width: 50%;
 }
-.choice{
-    margin-left: 10px;
-    margin-right: 10px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    color: white;
-    background-color: black;
-    border: solid 1px aqua;
-}
 
-.choice:hover{
-    color: black;
-    background-color: aqua;
-}
-
-#reset{
-    margin-left: 40px;
-    margin-right: 10px;
-    margin-top: -10px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    width: 130px;
-    color: black;
-    background-color: aqua;
-    border: solid 1px aqua;
-}
-
-#reset:hover{
-    background-color: white;
-}
-
-#score{
-    padding: 0px;
-    margin: 0px;
-}
-
-q.clinic{
-   margin-left: 40px;
-}
-.box img, .print-example img {
+.print-example img {
     width: 100%;
+    height: auto;
 }
 
-nav li ul li a, nav li ul li span {
-    margin: 0px;
+.box img {
+    max-width: 100%;
 }
 
 section.clinic {
     margin: 0px;
+}
+
+q.clinic {
+    margin: 0px 60px 20px;
+}
+
+section.clinic #reset {
+    margin-left: 60px;
+    width: 130px;
+}
+
+section.clinic > h2 {
+    font-size: 18px;
+    margin: 15px 60px 8px;
+}
+
+section.clinic #score {
+    margin: 0px;
+    padding: 0px;
 }
