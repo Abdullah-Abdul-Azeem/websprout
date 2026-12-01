@@ -34,7 +34,7 @@ The purpose of the website is to help students revise HTML, CSS and JavaScript t
 
 ## Team Contributions
 
-### Abdulrahman
+### Abdul Rahman Mohammed
 
 - Home
 - HTML Basics
